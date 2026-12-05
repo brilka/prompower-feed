@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<yml_catalog date="2026-12-04 16:39">
+<yml_catalog date="2026-12-05 16:49">
   <shop>
     <name>Prompower</name>
     <company>Мотрум</company>
@@ -87043,7 +87043,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/castiron_foot_0000.webp</picture>
         <description>Двигатель PROMPOWER 1LE9003-2BA23-3AA4. 45 кВт, 3000 об/мин, 225M, лапы (В3), 380/660В. Корпус Чугун. Типоразмер 225</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">1</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
       </offer>
       <offer id="1LE90032BB233AA4">
         <vendorCode>1LE90032BB233AA4</vendorCode>
