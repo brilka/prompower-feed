@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<yml_catalog date="2026-12-09 23:05">
+<yml_catalog date="2026-12-11 01:07">
   <shop>
     <name>Prompower</name>
     <company>Мотрум</company>
@@ -3814,7 +3814,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/ESM1-63_2_0000.webp</picture>
         <description>Автоматический выключатель ESM2-63/D32/2 (6kA), 32A, характеристика D, количество полюсов: 2P</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">100</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">99</warehouse>
         <param name="Вес" unit="кг">0.232</param>
       </offer>
       <offer id="ESM263D323">
@@ -4789,7 +4789,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/ESM1-63_2_0000.webp</picture>
         <description>Автоматический выключатель ESM1-63/C4/2 (10kA), 4A, характеристика C, количество полюсов: 2P</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">9</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">10</warehouse>
         <param name="Вес" unit="кг">0.232</param>
       </offer>
       <offer id="ESM163C41">
@@ -5029,7 +5029,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/ESM1-63_1_0000.webp</picture>
         <description>Автоматический выключатель ESM1-63/C2/1 (10kA), 2A, характеристика C, количество полюсов: 1P</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">30</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">31</warehouse>
         <param name="Вес" unit="кг">0.116</param>
       </offer>
       <offer id="ESM163C203">
@@ -5149,7 +5149,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/ESM1-63_1_0000.webp</picture>
         <description>Автоматический выключатель ESM1-63/C1/1 (10kA), 1A, характеристика C, количество полюсов: 1P</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">18</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">20</warehouse>
         <param name="Вес" unit="кг">0.116</param>
       </offer>
       <offer id="ESM163C103">
@@ -5179,7 +5179,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/ESM1-63_2_0000.webp</picture>
         <description>Автоматический выключатель ESM1-63/C10/2 (10kA), 10A, характеристика C, количество полюсов: 2P</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">2</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">3</warehouse>
         <param name="Вес" unit="кг">0.232</param>
       </offer>
       <offer id="ESM163C101">
@@ -5719,7 +5719,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PGV2ME16_0000.webp</picture>
         <description>Автоматический выключатель защиты двигателя серии Pulse, Диапазон регулировки тока (A) 9-14</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">106</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">104</warehouse>
         <param name="Вес" unit="кг">0.26</param>
       </offer>
       <offer id="PGV2ME14">
@@ -9308,7 +9308,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/HDR-100-24_0000.webp</picture>
         <description>Импульсный источник питания PROMPOWER HDR-100-24 в пластиковом корпусе, напряжение на выходе 24 B постоянного тока, номинальный ток 3.83 А, номинальная мощность 92 Вт. Входное напряжение 85-264 В переменного тока (120-370 В постоянного тока)</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">16</warehouse>
         <param name="Вес" unit="кг">0.29</param>
       </offer>
       <offer id="HDR1512">
@@ -9593,7 +9593,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/NDR-120-24_0000.webp</picture>
         <description>Импульсный источник питания PROMPOWER NDR-120-24 в металлическом корпусе, напряжение на выходе 24 В постоянного тока, номинальный ток 5 А, номинальная мощность 120 Вт. Входное напряжение 85-264 В переменного тока (120-370 В постоянного тока)</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">1057</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">1058</warehouse>
         <param name="Вес" unit="кг">0.6</param>
       </offer>
       <offer id="NDR48012">
@@ -16029,7 +16029,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/F4-K22.webp</picture>
         <description>Блок вспомогательных контактов фронтального монтажа F4-K22 для миниконтактора серии JLC1-K, 2НО+2НЗ</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">350</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">341</warehouse>
         <param name="Вес" unit="кг">0.05</param>
       </offer>
       <offer id="F4K11">
@@ -16104,7 +16104,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PLADN22_0000.webp</picture>
         <description>Блок вспомогательных контактов серии Pulse фронтального монтажа для контактора серии PLC1D, 2НО+2НЗ</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">265</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">242</warehouse>
         <param name="Вес" unit="кг">0.05</param>
       </offer>
       <offer id="PLADN20">
@@ -16336,7 +16336,7 @@
         <vendorCode>PDOTLdU0949</vendorCode>
         <name>PD-OTL-dU-0,94-9</name>
         <categoryId>37</categoryId>
-        <price>15605</price>
+        <price>15291</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -16351,7 +16351,7 @@
         <vendorCode>PDOTLdU1277</vendorCode>
         <name>PD-OTL-dU-1,27-7</name>
         <categoryId>37</categoryId>
-        <price>14142</price>
+        <price>14605</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -16366,7 +16366,7 @@
         <vendorCode>PDOTLdU1849</vendorCode>
         <name>PD-OTL-dU-1,8-4,9</name>
         <categoryId>37</categoryId>
-        <price>12731</price>
+        <price>14605</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -16381,7 +16381,7 @@
         <vendorCode>PDOTLdU49118</vendorCode>
         <name>PD-OTL-dU-4,91-1,8</name>
         <categoryId>37</categoryId>
-        <price>12731</price>
+        <price>14504</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -16396,7 +16396,7 @@
         <vendorCode>PDOTLdU0713</vendorCode>
         <name>PD-OTL-dU-0,7-13</name>
         <categoryId>37</categoryId>
-        <price>15920</price>
+        <price>15291</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -16411,7 +16411,7 @@
         <vendorCode>PDOTLdU0016456</vendorCode>
         <name>PD-OTL-dU-0,016-456</name>
         <categoryId>37</categoryId>
-        <price>72251</price>
+        <price>61409</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -16426,7 +16426,7 @@
         <vendorCode>PDOTLdU001739</vendorCode>
         <name>PD-OTL-dU-0,01-739</name>
         <categoryId>37</categoryId>
-        <price>137512</price>
+        <price>137517</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -16441,7 +16441,7 @@
         <vendorCode>PDOTLdU0017408</vendorCode>
         <name>PD-OTL-dU-0,017-408</name>
         <categoryId>37</categoryId>
-        <price>71784</price>
+        <price>61011</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -16456,7 +16456,7 @@
         <vendorCode>PDOTLdU0019377</vendorCode>
         <name>PD-OTL-dU-0,019-377</name>
         <categoryId>37</categoryId>
-        <price>69649</price>
+        <price>59205</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -16471,7 +16471,7 @@
         <vendorCode>PDOTLdU0023311</vendorCode>
         <name>PD-OTL-dU-0,023-311</name>
         <categoryId>37</categoryId>
-        <price>49681</price>
+        <price>42226</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -16486,7 +16486,7 @@
         <vendorCode>PDOTLdU0027258</vendorCode>
         <name>PD-OTL-dU-0,027-258</name>
         <categoryId>37</categoryId>
-        <price>49392</price>
+        <price>41984</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -16501,7 +16501,7 @@
         <vendorCode>PDOTLdU0041192</vendorCode>
         <name>PD-OTL-dU-0,041-192</name>
         <categoryId>37</categoryId>
-        <price>39187</price>
+        <price>35262</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -16516,7 +16516,7 @@
         <vendorCode>PDOTLdU0057139</vendorCode>
         <name>PD-OTL-dU-0,057-139</name>
         <categoryId>37</categoryId>
-        <price>36398</price>
+        <price>30935</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -16531,7 +16531,7 @@
         <vendorCode>PDOTLdU0071113</vendorCode>
         <name>PD-OTL-dU-0,071-113</name>
         <categoryId>37</categoryId>
-        <price>36330</price>
+        <price>30878</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -16546,7 +16546,7 @@
         <vendorCode>PDOTLdU008495</vendorCode>
         <name>PD-OTL-dU-0,084-95</name>
         <categoryId>37</categoryId>
-        <price>29671</price>
+        <price>26703</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -16561,7 +16561,7 @@
         <vendorCode>PDOTLdU0012577</vendorCode>
         <name>PD-OTL-dU-0,012-577</name>
         <categoryId>37</categoryId>
-        <price>117026</price>
+        <price>117023</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -16576,7 +16576,7 @@
         <vendorCode>PDOTLdU01458</vendorCode>
         <name>PD-OTL-dU-0,14-58</name>
         <categoryId>37</categoryId>
-        <price>19526</price>
+        <price>20569</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -16591,7 +16591,7 @@
         <vendorCode>PDOTLdU01649</vendorCode>
         <name>PD-OTL-dU-0,16-49</name>
         <categoryId>37</categoryId>
-        <price>19083</price>
+        <price>20427</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -16606,7 +16606,7 @@
         <vendorCode>PDOTLdU0179</vendorCode>
         <name>PD-OTL-dU-0,1-79</name>
         <categoryId>37</categoryId>
-        <price>28047</price>
+        <price>25242</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -16621,7 +16621,7 @@
         <vendorCode>PDOTLdU0037215</vendorCode>
         <name>PD-OTL-dU-0,037-215</name>
         <categoryId>37</categoryId>
-        <price>48856</price>
+        <price>39080</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -16636,7 +16636,7 @@
         <vendorCode>PDOTLdU0240</vendorCode>
         <name>PD-OTL-dU-0,2-40</name>
         <categoryId>37</categoryId>
-        <price>18811</price>
+        <price>20410</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -16651,7 +16651,7 @@
         <vendorCode>PDOTLdU02433</vendorCode>
         <name>PD-OTL-dU-0,24-33</name>
         <categoryId>37</categoryId>
-        <price>18752</price>
+        <price>16871</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -16666,7 +16666,7 @@
         <vendorCode>PDOTLdU04221</vendorCode>
         <name>PD-OTL-dU-0,42-21</name>
         <categoryId>37</categoryId>
-        <price>18692</price>
+        <price>16629</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -16681,7 +16681,7 @@
         <vendorCode>PDOTLdU05217</vendorCode>
         <name>PD-OTL-dU-0,52-17</name>
         <categoryId>37</categoryId>
-        <price>16405</price>
+        <price>16412</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -16696,7 +16696,7 @@
         <vendorCode>PDOTLdU0008768</vendorCode>
         <name>PD-OTL-dU-0,008-768</name>
         <categoryId>37</categoryId>
-        <price>137887</price>
+        <price>137885</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -16711,7 +16711,7 @@
         <vendorCode>PDOTLdU3228</vendorCode>
         <name>PD-OTL-dU-3,2-2,8</name>
         <categoryId>37</categoryId>
-        <price>12731</price>
+        <price>14504</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -16726,7 +16726,7 @@
         <vendorCode>PDOTLdU00041426</vendorCode>
         <name>PD-OTL-dU-0,004-1426</name>
         <categoryId>37</categoryId>
-        <price>196327</price>
+        <price>196321</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -16741,7 +16741,7 @@
         <vendorCode>PDOTLdU00051129</vendorCode>
         <name>PD-OTL-dU-0,005-1129</name>
         <categoryId>37</categoryId>
-        <price>194584</price>
+        <price>194581</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -16756,7 +16756,7 @@
         <vendorCode>PDOTLdU00051140</vendorCode>
         <name>PD-OTL-dU-0,005-1140</name>
         <categoryId>37</categoryId>
-        <price>194881</price>
+        <price>194882</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -16771,7 +16771,7 @@
         <vendorCode>PDOTLdU0007911</vendorCode>
         <name>PD-OTL-dU-0,007-911</name>
         <categoryId>37</categoryId>
-        <price>163569</price>
+        <price>163573</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -16786,7 +16786,7 @@
         <vendorCode>PDOTLdU0011660</vendorCode>
         <name>PD-OTL-dU-0,011-660</name>
         <categoryId>37</categoryId>
-        <price>128166</price>
+        <price>128165</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -16801,7 +16801,7 @@
         <vendorCode>PDOTLdU0014512</vendorCode>
         <name>PD-OTL-dU-0,014-512</name>
         <categoryId>37</categoryId>
-        <price>83222</price>
+        <price>70737</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -16811,306 +16811,6 @@
         <description>PD-OTL-dU-0,014-512, дроссель 3-фазный  моторный ограничивающий dU/dt, номинальное напряжение 400В, индуктивность 0,014 мГн, номинальный ток 512А,  частота сети 50 Гц, частота ШИМ  3…16 кГц, степень зашиты IP00</description>
         <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
         <param name="Вес" unit="кг">32</param>
-      </offer>
-      <offer id="PDDC1520">
-        <vendorCode>PDDC1520</vendorCode>
-        <name>PD-DC-1,5-20</name>
-        <categoryId>38</categoryId>
-        <price>13530</price>
-        <vat>7</vat>
-        <step-quantity>1</step-quantity>
-        <preorder>1</preorder>
-        <brand>Prompower</brand>
-        <vendor>Prompower</vendor>
-        <picture>https://prompower.ru/products/prompower/PD-DC-1-50_0001.webp</picture>
-        <description>PD-DC-1,5-20, сглаживающий дроссель для звена постоянного тока, номинальное напряжение до 750В (стандартно 230 В), индуктивность 1,5 мГн, номинальный ток 20А,  частота пульсаций 300 Гц, степень защиты IP00</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
-        <param name="Вес" unit="кг">6</param>
-      </offer>
-      <offer id="PDDC150">
-        <vendorCode>PDDC150</vendorCode>
-        <name>PD-DC-1-50</name>
-        <categoryId>38</categoryId>
-        <price>17663</price>
-        <vat>7</vat>
-        <step-quantity>1</step-quantity>
-        <preorder>1</preorder>
-        <brand>Prompower</brand>
-        <vendor>Prompower</vendor>
-        <picture>https://prompower.ru/products/prompower/PD-DC-1-50_0001.webp</picture>
-        <description>PD-DC-1-50, сглаживающий дроссель для звена постоянного тока, номинальное напряжение до 750В (стандартно 230 В), индуктивность 1 мГн, номинальный ток 50А,  частота пульсаций 300 Гц, степень защиты IP00</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
-        <param name="Вес" unit="кг">6</param>
-      </offer>
-      <offer id="PDDC1140">
-        <vendorCode>PDDC1140</vendorCode>
-        <name>PD-DC-1,1-40</name>
-        <categoryId>38</categoryId>
-        <price>17110</price>
-        <vat>7</vat>
-        <step-quantity>1</step-quantity>
-        <preorder>1</preorder>
-        <brand>Prompower</brand>
-        <vendor>Prompower</vendor>
-        <picture>https://prompower.ru/products/prompower/PD-DC-1-50_0001.webp</picture>
-        <description>PD-DC-1,1-40, сглаживающий дроссель для звена постоянного тока, номинальное напряжение до 750В (стандартно 230 В), индуктивность 1,1 мГн, номинальный ток 40А,  частота пульсаций 300 Гц, степень защиты IP00</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
-        <param name="Вес" unit="кг">1</param>
-      </offer>
-      <offer id="PDDC0970">
-        <vendorCode>PDDC0970</vendorCode>
-        <name>PD-DC-0,9-70</name>
-        <categoryId>38</categoryId>
-        <price>34017</price>
-        <vat>7</vat>
-        <step-quantity>1</step-quantity>
-        <preorder>1</preorder>
-        <brand>Prompower</brand>
-        <vendor>Prompower</vendor>
-        <picture>https://prompower.ru/products/prompower/PD-DC-1-50_0001.webp</picture>
-        <description>PD-DC-0,9-70, сглаживающий дроссель для звена постоянного тока, номинальное напряжение до 750В (стандартно 230 В), индуктивность 0,9 мГн, номинальный ток 70А,  частота пульсаций 300 Гц, степень защиты IP00</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
-        <param name="Вес" unit="кг">1</param>
-      </offer>
-      <offer id="PDDC09265">
-        <vendorCode>PDDC09265</vendorCode>
-        <name>PD-DC-0,92-65</name>
-        <categoryId>38</categoryId>
-        <price>27137</price>
-        <vat>7</vat>
-        <step-quantity>1</step-quantity>
-        <preorder>1</preorder>
-        <brand>Prompower</brand>
-        <vendor>Prompower</vendor>
-        <picture>https://prompower.ru/products/prompower/PD-DC-1-50_0001.webp</picture>
-        <description>PD-DC-0,92-65, сглаживающий дроссель для звена постоянного тока, номинальное напряжение до 750В (стандартно 230 В), индуктивность 0,92 мГн, номинальный ток 65А,  частота пульсаций 300 Гц, степень защиты IP00</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
-        <param name="Вес" unit="кг">1</param>
-      </offer>
-      <offer id="PDDC08680">
-        <vendorCode>PDDC08680</vendorCode>
-        <name>PD-DC-0,86-80</name>
-        <categoryId>38</categoryId>
-        <price>34867</price>
-        <vat>7</vat>
-        <step-quantity>1</step-quantity>
-        <preorder>1</preorder>
-        <brand>Prompower</brand>
-        <vendor>Prompower</vendor>
-        <picture>https://prompower.ru/products/prompower/PD-DC-1-50_0001.webp</picture>
-        <description>PD-DC-0,86-80, сглаживающий дроссель для звена постоянного тока, номинальное напряжение до 750В (стандартно 230 В), индуктивность 0,86 мГн, номинальный ток 80А,  частота пульсаций 300 Гц, степень защиты IP00</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
-        <param name="Вес" unit="кг">1</param>
-      </offer>
-      <offer id="PDDC07100">
-        <vendorCode>PDDC07100</vendorCode>
-        <name>PD-DC-0,7-100</name>
-        <categoryId>38</categoryId>
-        <price>37537</price>
-        <vat>7</vat>
-        <step-quantity>1</step-quantity>
-        <preorder>1</preorder>
-        <brand>Prompower</brand>
-        <vendor>Prompower</vendor>
-        <picture>https://prompower.ru/products/prompower/PD-DC-1-50_0001.webp</picture>
-        <description>PD-DC-0,7-100, сглаживающий дроссель для звена постоянного тока, номинальное напряжение до 750В (стандартно 230 В), индуктивность 0,7 мГн, номинальный ток 100А,  частота пульсаций 300 Гц, степень защиты IP00</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
-        <param name="Вес" unit="кг">13.5</param>
-      </offer>
-      <offer id="PDDC065120">
-        <vendorCode>PDDC065120</vendorCode>
-        <name>PD-DC-0,65-120</name>
-        <categoryId>38</categoryId>
-        <price>39136</price>
-        <vat>7</vat>
-        <step-quantity>1</step-quantity>
-        <preorder>1</preorder>
-        <brand>Prompower</brand>
-        <vendor>Prompower</vendor>
-        <picture>https://prompower.ru/products/prompower/PD-DC-1-50_0001.webp</picture>
-        <description>PD-DC-0,65-120, сглаживающий дроссель для звена постоянного тока, номинальное напряжение до 750В (стандартно 230 В), индуктивность 0,65 мГн, номинальный ток 120А,  частота пульсаций 300 Гц, степень защиты IP00</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
-        <param name="Вес" unit="кг">14.5</param>
-      </offer>
-      <offer id="PDDC047150">
-        <vendorCode>PDDC047150</vendorCode>
-        <name>PD-DC-0,47-150</name>
-        <categoryId>38</categoryId>
-        <price>41126</price>
-        <vat>7</vat>
-        <step-quantity>1</step-quantity>
-        <preorder>1</preorder>
-        <brand>Prompower</brand>
-        <vendor>Prompower</vendor>
-        <picture>https://prompower.ru/products/prompower/PD-DC-1-50_0001.webp</picture>
-        <description>PD-DC-0,47-150, сглаживающий дроссель для звена постоянного тока, номинальное напряжение до 750В (стандартно 230 В), индуктивность 0,47 мГн, номинальный ток 150А,  частота пульсаций 300 Гц, степень защиты IP00</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
-        <param name="Вес" unit="кг">16</param>
-      </offer>
-      <offer id="PDDC035200">
-        <vendorCode>PDDC035200</vendorCode>
-        <name>PD-DC-0,35-200</name>
-        <categoryId>38</categoryId>
-        <price>53806</price>
-        <vat>7</vat>
-        <step-quantity>1</step-quantity>
-        <preorder>1</preorder>
-        <brand>Prompower</brand>
-        <vendor>Prompower</vendor>
-        <picture>https://prompower.ru/products/prompower/PD-DC-1-50_0001.webp</picture>
-        <description>PD-DC-0,35-200, сглаживающий дроссель для звена постоянного тока, номинальное напряжение до 750В (стандартно 230 В), индуктивность 0,35 мГн, номинальный ток 200А,  частота пульсаций 300 Гц, степень защиты IP00</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
-        <param name="Вес" unit="кг">21</param>
-      </offer>
-      <offer id="PDDC029240">
-        <vendorCode>PDDC029240</vendorCode>
-        <name>PD-DC-0,29-240</name>
-        <categoryId>38</categoryId>
-        <price>67795</price>
-        <vat>7</vat>
-        <step-quantity>1</step-quantity>
-        <preorder>1</preorder>
-        <brand>Prompower</brand>
-        <vendor>Prompower</vendor>
-        <picture>https://prompower.ru/products/prompower/PD-DC-1-50_0001.webp</picture>
-        <description>PD-DC-0,29-240, сглаживающий дроссель для звена постоянного тока, номинальное напряжение до 750В (стандартно 230 В), индуктивность 0,29 мГн, номинальный ток 240А,  частота пульсаций 300 Гц, степень защиты IP00</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
-        <param name="Вес" unit="кг">23</param>
-      </offer>
-      <offer id="PDDC024290">
-        <vendorCode>PDDC024290</vendorCode>
-        <name>PD-DC-0,24-290</name>
-        <categoryId>38</categoryId>
-        <price>69913</price>
-        <vat>7</vat>
-        <step-quantity>1</step-quantity>
-        <preorder>1</preorder>
-        <brand>Prompower</brand>
-        <vendor>Prompower</vendor>
-        <picture>https://prompower.ru/products/prompower/PD-DC-1-50_0001.webp</picture>
-        <description>PD-DC-0,24-290, сглаживающий дроссель для звена постоянного тока, номинальное напряжение до 750В (стандартно 230 В), индуктивность 0,24 мГн, номинальный ток 290А,  частота пульсаций 300 Гц, степень защиты IP00</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
-        <param name="Вес" unit="кг">25</param>
-      </offer>
-      <offer id="PDDC018400">
-        <vendorCode>PDDC018400</vendorCode>
-        <name>PD-DC-0,18-400</name>
-        <categoryId>38</categoryId>
-        <price>83443</price>
-        <vat>7</vat>
-        <step-quantity>1</step-quantity>
-        <preorder>1</preorder>
-        <brand>Prompower</brand>
-        <vendor>Prompower</vendor>
-        <picture>https://prompower.ru/products/prompower/PD-DC-0_18-400_0001.webp</picture>
-        <description>PD-DC-0,18-400, сглаживающий дроссель для звена постоянного тока, номинальное напряжение до 750В (стандартно 230 В), индуктивность 0,18 мГн, номинальный ток 400А,  частота пульсаций 300 Гц, степень защиты IP00</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
-        <param name="Вес" unit="кг">35.5</param>
-      </offer>
-      <offer id="PDDC01700">
-        <vendorCode>PDDC01700</vendorCode>
-        <name>PD-DC-0,1-700</name>
-        <categoryId>38</categoryId>
-        <price>177737</price>
-        <vat>7</vat>
-        <step-quantity>1</step-quantity>
-        <preorder>1</preorder>
-        <brand>Prompower</brand>
-        <vendor>Prompower</vendor>
-        <picture>https://prompower.ru/products/prompower/PD-DC-0_18-400_0001.webp</picture>
-        <description>PD-DC-0,1-700, сглаживающий дроссель для звена постоянного тока, номинальное напряжение до 750В (стандартно 230 В), индуктивность 0,1 мГн, номинальный ток 700А,  частота пульсаций 300 Гц, степень защиты IP00</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
-        <param name="Вес" unit="кг">1</param>
-      </offer>
-      <offer id="PDDC014500">
-        <vendorCode>PDDC014500</vendorCode>
-        <name>PD-DC-0,14-500</name>
-        <categoryId>38</categoryId>
-        <price>86198</price>
-        <vat>7</vat>
-        <step-quantity>1</step-quantity>
-        <preorder>1</preorder>
-        <brand>Prompower</brand>
-        <vendor>Prompower</vendor>
-        <picture>https://prompower.ru/products/prompower/PD-DC-0_18-400_0001.webp</picture>
-        <description>PD-DC-0,14-500, сглаживающий дроссель для звена постоянного тока, номинальное напряжение до 750В (стандартно 230 В), индуктивность 0,14 мГн, номинальный ток 500А,  частота пульсаций 300 Гц, степень защиты IP00</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
-        <param name="Вес" unit="кг">37</param>
-      </offer>
-      <offer id="PDDC0125560">
-        <vendorCode>PDDC0125560</vendorCode>
-        <name>PD-DC-0,125-560</name>
-        <categoryId>38</categoryId>
-        <price>102671</price>
-        <vat>7</vat>
-        <step-quantity>1</step-quantity>
-        <preorder>1</preorder>
-        <brand>Prompower</brand>
-        <vendor>Prompower</vendor>
-        <picture>https://prompower.ru/products/prompower/PD-DC-0_18-400_0001.webp</picture>
-        <description>PD-DC-0,125-560, сглаживающий дроссель для звена постоянного тока, номинальное напряжение до 750В (стандартно 230 В), индуктивность 0,125 мГн, номинальный ток 560А,  частота пульсаций 300 Гц, степень защиты IP00</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
-        <param name="Вес" unit="кг">1</param>
-      </offer>
-      <offer id="PDDC011640">
-        <vendorCode>PDDC011640</vendorCode>
-        <name>PD-DC-0,11-640</name>
-        <categoryId>38</categoryId>
-        <price>165619</price>
-        <vat>7</vat>
-        <step-quantity>1</step-quantity>
-        <preorder>1</preorder>
-        <brand>Prompower</brand>
-        <vendor>Prompower</vendor>
-        <picture>https://prompower.ru/products/prompower/PD-DC-0_18-400_0001.webp</picture>
-        <description>PD-DC-0,11-640, сглаживающий дроссель для звена постоянного тока, номинальное напряжение до 750В (стандартно 230 В), индуктивность 0,11 мГн, номинальный ток 640А,  частота пульсаций 300 Гц, степень защиты IP00</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
-        <param name="Вес" unit="кг">51</param>
-      </offer>
-      <offer id="PDDC008800">
-        <vendorCode>PDDC008800</vendorCode>
-        <name>PD-DC-0,08-800</name>
-        <categoryId>38</categoryId>
-        <price>191123</price>
-        <vat>7</vat>
-        <step-quantity>1</step-quantity>
-        <preorder>1</preorder>
-        <brand>Prompower</brand>
-        <vendor>Prompower</vendor>
-        <picture>https://prompower.ru/products/prompower/PD-DC-0_18-400_0001.webp</picture>
-        <description>PD-DC-0,08-800, сглаживающий дроссель для звена постоянного тока, номинальное напряжение до 750В (стандартно 230 В), индуктивность 0,08 мГн, номинальный ток 800А,  частота пульсаций 300 Гц, степень защиты IP00</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
-        <param name="Вес" unit="кг">1</param>
-      </offer>
-      <offer id="PDDC015325">
-        <vendorCode>PDDC015325</vendorCode>
-        <name>PD-DC-0,15-325</name>
-        <categoryId>38</categoryId>
-        <price>71180</price>
-        <vat>7</vat>
-        <step-quantity>1</step-quantity>
-        <preorder>1</preorder>
-        <brand>Prompower</brand>
-        <vendor>Prompower</vendor>
-        <picture>https://prompower.ru/products/prompower/PD-DC-0_15-325_0001.webp</picture>
-        <description>PD-DC-0,15-325, сглаживающий дроссель для звена постоянного тока, номинальное напряжение до 750В (стандартно 230 В), индуктивность 0,15 мГн, номинальный ток 325А,  частота пульсаций 300 Гц, степень защиты IP00</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
-        <param name="Вес" unit="кг">98</param>
-      </offer>
-      <offer id="PDDC0041600">
-        <vendorCode>PDDC0041600</vendorCode>
-        <name>PD-DC-0,04-1600</name>
-        <categoryId>38</categoryId>
-        <price>228464</price>
-        <vat>7</vat>
-        <step-quantity>1</step-quantity>
-        <preorder>1</preorder>
-        <brand>Prompower</brand>
-        <vendor>Prompower</vendor>
-        <picture>https://prompower.ru/products/prompower/PD-DC-0_04-1600_0001.webp</picture>
-        <description>PD-DC-0,04-1600, сглаживающий дроссель для звена постоянного тока, номинальное напряжение до 750В (стандартно 230 В), индуктивность 0,04 мГн, номинальный ток 1600А,  частота пульсаций 300 Гц, степень защиты IP00</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
-        <param name="Вес" unit="кг">98</param>
       </offer>
       <offer id="PZP.80.14">
         <vendorCode>PZP.80.14</vendorCode>
@@ -18426,7 +18126,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/KT112-D08-DS1250_0000.webp</picture>
         <description>Индуктивный датчик KT112-D08PA-DS1250-TA, никелированная латунь, незаподлицо, диаметр М12, расстояние срабатывания 8 мм, PNP-НО, 3х проводное подключение, разъем М12</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">150</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">145</warehouse>
       </offer>
       <offer id="KT130D25NAD355LY">
         <vendorCode>KT130D25NAD355LY</vendorCode>
@@ -19000,7 +18700,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/KT112-D08-DS1250_0000.webp</picture>
         <description>Индуктивный датчик KT112-D08PB-DS1250-LY, никелированная латунь, незаподлицо, диаметр М12, расстояние срабатывания 8 мм, PNP-НЗ, 3х проводное подключение, разъём М12</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">33</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">28</warehouse>
       </offer>
       <offer id="KT112D08PBD350LY">
         <vendorCode>KT112D08PBD350LY</vendorCode>
@@ -19014,7 +18714,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/KT112-D08-D350_0000.webp</picture>
         <description>Индуктивный датчик KT112-D08PB-D350-LY, никелированная латунь, незаподлицо, диаметр М12, расстояние срабатывания 8 мм, PNP-НЗ, 3х проводное подключение, кабель 2 метра</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">68</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">64</warehouse>
       </offer>
       <offer id="KT112D08NAD350LY">
         <vendorCode>KT112D08NAD350LY</vendorCode>
@@ -19128,7 +18828,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/KJ208-D02-D345_0000.webp</picture>
         <description>Индуктивный датчик KJ208-D02PA-D345-TA, нержавеющая сталь, заподлицо, диаметр М8, расстояние срабатывания 2 мм, PNP-НО, 3х проводное подключение, кабель 2м</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">71</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">68</warehouse>
       </offer>
       <offer id="KJ208D02NADS845TA">
         <vendorCode>KJ208D02NADS845TA</vendorCode>
@@ -19268,7 +18968,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/KJT-J12A4-LY_0000.webp</picture>
         <description>KJT-J12A4-5M-TA - Кабель с разъёмом 5 метров. Разъём M12 угловой. 4-pin</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">20</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">12</warehouse>
       </offer>
       <offer id="KJTJ12A420MTA">
         <vendorCode>KJTJ12A420MTA</vendorCode>
@@ -23151,7 +22851,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/JLC1-D25_0000.webp</picture>
         <description>Контактор переменного тока JLC1-D25-01 (AC220), номинальный ток 25A, 3 полюса, дополнительный контакт 1НЗ, напряжение катушки 220VAC</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">235</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">231</warehouse>
         <param name="Вес" unit="кг">0.4</param>
       </offer>
       <offer id="JLC1D3210AC220">
@@ -23691,7 +23391,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PLC1D09BD_0000.webp</picture>
         <description>Контактор серии Pulse, Номинальный ток 9A, 3 полюса, дополнительные контакты 1НО+1НЗ, напряжение катушки 24VDC</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">158</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">153</warehouse>
         <param name="Вес" unit="кг">0.48</param>
       </offer>
       <offer id="PLC1D09M7">
@@ -23751,7 +23451,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PLC1D18BD_0000.webp</picture>
         <description>Контактор серии Pulse, Номинальный ток 18A, 3 полюса, дополнительные контакты 1НО+1НЗ, напряжение катушки 24VDC</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">88</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">77</warehouse>
         <param name="Вес" unit="кг">0.49</param>
       </offer>
       <offer id="PLC1D18M7">
@@ -23766,7 +23466,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PLC1D18_0000.webp</picture>
         <description>Контактор серии Pulse, Номинальный ток 18A, 3 полюса, дополнительные контакты 1НО+1НЗ, напряжение катушки 220VAC</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">106</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">107</warehouse>
         <param name="Вес" unit="кг">0.33</param>
       </offer>
       <offer id="PLC1D25BD">
@@ -23781,7 +23481,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PLC1D25BD_0000.webp</picture>
         <description>Контактор серии Pulse, Номинальный ток 25A, 3 полюса, дополнительные контакты 1НО+1НЗ, напряжение катушки 24VDC</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">51</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">48</warehouse>
         <param name="Вес" unit="кг">0.53</param>
       </offer>
       <offer id="PLC1D25M7">
@@ -23811,7 +23511,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PLC1D32BD_0000.webp</picture>
         <description>Контактор серии Pulse, Номинальный ток 32A, 3 полюса, дополнительные контакты 1НО+1НЗ, напряжение катушки 24VDC</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">21</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">1</warehouse>
         <param name="Вес" unit="кг">0.535</param>
       </offer>
       <offer id="PLC1D32M7">
@@ -24111,7 +23811,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PLP1K1201BD_0000.webp</picture>
         <description>Миниконтактор серии Pulse, Номинальный ток 12A, 3 полюса, дополнительный контакт 1НЗ, напряжение катушки 24VDC</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">61</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">60</warehouse>
         <param name="Вес" unit="кг">0.225</param>
       </offer>
       <offer id="PLP1K1210BD">
@@ -24814,7 +24514,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PMP-01-E1WT-D.webp</picture>
         <description>Модуль расширения для PMP301 и PMP-SEC. Весовой модуль. 4 канала 23 бит АЦП. Питание 24VDC</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">1</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">2</warehouse>
       </offer>
       <offer id="PMP01E8PX8YR">
         <vendorCode>PMP01E8PX8YR</vendorCode>
@@ -29777,7 +29477,7 @@
         <vendorCode>PDOTL02566</vendorCode>
         <name>PD-OTL-0,25-66</name>
         <categoryId>39</categoryId>
-        <price>36491</price>
+        <price>31021</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -29792,7 +29492,7 @@
         <vendorCode>PDOTL0280</vendorCode>
         <name>PD-OTL-0,2-80</name>
         <categoryId>39</categoryId>
-        <price>36874</price>
+        <price>31341</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -29807,7 +29507,7 @@
         <vendorCode>PDOTL0354</vendorCode>
         <name>PD-OTL-0,3-54</name>
         <categoryId>39</categoryId>
-        <price>26967</price>
+        <price>23898</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -29822,7 +29522,7 @@
         <vendorCode>PDOTL0440</vendorCode>
         <name>PD-OTL-0,4-40</name>
         <categoryId>39</categoryId>
-        <price>19815</price>
+        <price>22125</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -29837,7 +29537,7 @@
         <vendorCode>PDOTL04834</vendorCode>
         <name>PD-OTL-0,48-34</name>
         <categoryId>39</categoryId>
-        <price>18692</price>
+        <price>16144</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -29852,7 +29552,7 @@
         <vendorCode>PDOTL1115</vendorCode>
         <name>PD-OTL-1,1-15</name>
         <categoryId>39</categoryId>
-        <price>16949</price>
+        <price>15600</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -29867,7 +29567,7 @@
         <vendorCode>PDOTL1710</vendorCode>
         <name>PD-OTL-1,7-10</name>
         <categoryId>39</categoryId>
-        <price>15631</price>
+        <price>15475</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -29882,7 +29582,7 @@
         <vendorCode>PDOTL276</vendorCode>
         <name>PD-OTL-2,7-6</name>
         <categoryId>39</categoryId>
-        <price>13981</price>
+        <price>14304</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -29897,7 +29597,7 @@
         <vendorCode>PDOTL28</vendorCode>
         <name>PD-OTL-2-8</name>
         <categoryId>39</categoryId>
-        <price>15554</price>
+        <price>15282</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -29912,7 +29612,7 @@
         <vendorCode>PDOTL44</vendorCode>
         <name>PD-OTL-4-4</name>
         <categoryId>39</categoryId>
-        <price>13811</price>
+        <price>14295</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -29927,7 +29627,7 @@
         <vendorCode>PDOTL543</vendorCode>
         <name>PD-OTL-5,4-3</name>
         <categoryId>39</categoryId>
-        <price>13726</price>
+        <price>14287</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -29942,7 +29642,7 @@
         <vendorCode>PDOTL00141150</vendorCode>
         <name>PD-OTL-0,014-1150</name>
         <categoryId>39</categoryId>
-        <price>381505</price>
+        <price>373662</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -29957,7 +29657,7 @@
         <vendorCode>PDOTL00161000</vendorCode>
         <name>PD-OTL-0,016-1000</name>
         <categoryId>39</categoryId>
-        <price>338772</price>
+        <price>338773</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -29972,7 +29672,7 @@
         <vendorCode>PDOTL0018900</vendorCode>
         <name>PD-OTL-0,018-900</name>
         <categoryId>39</categoryId>
-        <price>317027</price>
+        <price>293168</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -30002,7 +29702,7 @@
         <vendorCode>PDOTL0025650</vendorCode>
         <name>PD-OTL-0,025-650</name>
         <categoryId>39</categoryId>
-        <price>152709</price>
+        <price>152707</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -30017,7 +29717,7 @@
         <vendorCode>PDOTL002810</vendorCode>
         <name>PD-OTL-0,02-810</name>
         <categoryId>39</categoryId>
-        <price>275705</price>
+        <price>275702</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -30032,7 +29732,7 @@
         <vendorCode>PDOTL0028570</vendorCode>
         <name>PD-OTL-0,028-570</name>
         <categoryId>39</categoryId>
-        <price>132308</price>
+        <price>132305</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -30047,7 +29747,7 @@
         <vendorCode>PDOTL0036450</vendorCode>
         <name>PD-OTL-0,036-450</name>
         <categoryId>39</categoryId>
-        <price>105129</price>
+        <price>94615</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -30062,7 +29762,7 @@
         <vendorCode>PDOTL0045360</vendorCode>
         <name>PD-OTL-0,045-360</name>
         <categoryId>39</categoryId>
-        <price>84787</price>
+        <price>76307</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -30077,7 +29777,7 @@
         <vendorCode>PDOTL0628</vendorCode>
         <name>PD-OTL-0,6-28</name>
         <categoryId>39</categoryId>
-        <price>18573</price>
+        <price>16060</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -30092,7 +29792,7 @@
         <vendorCode>PDOTL0820</vendorCode>
         <name>PD-OTL-0,8-20</name>
         <categoryId>39</categoryId>
-        <price>18403</price>
+        <price>15901</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -30107,7 +29807,7 @@
         <vendorCode>PDOTL0056290</vendorCode>
         <name>PD-OTL-0,056-290</name>
         <categoryId>39</categoryId>
-        <price>76648</price>
+        <price>65149</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -30122,7 +29822,7 @@
         <vendorCode>PDOTL0067240</vendorCode>
         <name>PD-OTL-0,067-240</name>
         <categoryId>39</categoryId>
-        <price>61264</price>
+        <price>52074</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -30137,7 +29837,7 @@
         <vendorCode>PDOTL008200</vendorCode>
         <name>PD-OTL-0,08-200</name>
         <categoryId>39</categoryId>
-        <price>52785</price>
+        <price>44864</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -30152,7 +29852,7 @@
         <vendorCode>PDOTL011140</vendorCode>
         <name>PD-OTL-0,11-140</name>
         <categoryId>39</categoryId>
-        <price>42980</price>
+        <price>38680</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -30167,7 +29867,7 @@
         <vendorCode>PDOTL01160</vendorCode>
         <name>PD-OTL-0,1-160</name>
         <categoryId>39</categoryId>
-        <price>45072</price>
+        <price>40562</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -30182,7 +29882,7 @@
         <vendorCode>PDOTL016100</vendorCode>
         <name>PD-OTL-0,16-100</name>
         <categoryId>39</categoryId>
-        <price>37248</price>
+        <price>33523</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -30197,7 +29897,7 @@
         <vendorCode>PDOTL014110</vendorCode>
         <name>PD-OTL-0,14-110</name>
         <categoryId>39</categoryId>
-        <price>39289</price>
+        <price>35360</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -43719,7 +43419,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/pd310io1.webp</picture>
         <description>PD310IO1 Модуль расширения входов/выходов (4xDI (NPN/PNP), 1xDO (NPN), 2xRLO, 1xTh (KTY84, PT100, PT1000), 1xAO (0...10V, 0/4...20mA)</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">72</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">73</warehouse>
         <param name="Вес" unit="кг">0.2</param>
       </offer>
       <offer id="PD310EN1">
@@ -43905,7 +43605,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PD310KEY7_0000.webp</picture>
         <description>PD310KEY7 Выносная 2-строчная панель управления для ПЧ PD210, PD310</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">119</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">111</warehouse>
         <param name="Вес" unit="кг">0.094</param>
       </offer>
       <offer id="PDCommsRepeater">
@@ -43949,7 +43649,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/FE6370_3D0000.webp</picture>
         <description>Панель оператора PROMPOWER PH7-070S-FE. Диагональ 7". Экран TFT разрешение 1024*600. Встроенный Ethernet. Сетевые подключения Ethernet, COM1:RS232/RS422/RS485, COM2:RS485, COM3:RS232.</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">269</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">258</warehouse>
       </offer>
       <offer id="PH4043SF">
         <vendorCode>PH4043SF</vendorCode>
@@ -48424,7 +48124,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/101.webp</picture>
         <description>Промышленный панельный компьютер PROMPOWER PIC-I51235U-101-C</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">1</warehouse>
       </offer>
       <offer id="PICI51155G7S215R">
         <vendorCode>PICI51155G7S215R</vendorCode>
@@ -57214,7 +56914,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PD150-A4004B-0001.webp</picture>
         <description>Преобразователь частоты PROMPOWER PD150-A4004B, номинальная мощность 0,4/0,75 кВт, напряжение питания 380 B, 3ф, номинальный ток 1,5/2,5 А, степень защиты IP20, встроенный ЭМС фильтр, встроенный тормозной модуль (прерыватель), встроенная панель управления, встроенный протокол Modbus RTU (RS485), 4 дискретных входа, 1 дискретный выход, 1 аналоговый вход (0-10 В, 0/4-20 мА), 1 аналоговый выход (0-10 В, 0/4-20 мА), 1 релейный выход, дискретные входы NPN/PNP</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">32</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">31</warehouse>
         <param name="Вес" unit="кг">0.54</param>
       </offer>
       <offer id="PD150A4007B">
@@ -57274,7 +56974,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PD150-A4040B-0001.webp</picture>
         <description>Преобразователь частоты PROMPOWER PD150-A4040B, номинальная мощность 4/5,5 кВт, напряжение питания 380 B, 3ф, номинальный ток 10/13 А, степень защиты IP20, встроенный ЭМС фильтр, встроенный тормозной модуль (прерыватель), встроенная панель управления, встроенный протокол Modbus RTU (RS485), 4 дискретных входа, 1 дискретный выход, 1 аналоговый вход (0-10 В, 0/4-20 мА), 1 аналоговый выход (0-10 В, 0/4-20 мА), 1 релейный выход, дискретные входы NPN/PNP</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">37</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">36</warehouse>
         <param name="Вес" unit="кг">0.93</param>
       </offer>
       <offer id="PD150A4055B">
@@ -57289,7 +56989,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PD150-A4055B-0001.webp</picture>
         <description>Преобразователь частоты PROMPOWER PD150-A4055B, номинальная мощность 5,5/7,5 кВт, напряжение питания 380 B, 3ф, номинальный ток 13/17 А, степень защиты IP20, встроенный ЭМС фильтр, встроенный тормозной модуль (прерыватель), встроенная панель управления, встроенный протокол Modbus RTU (RS485), 4 дискретных входа, 1 дискретный выход, 1 аналоговый вход (0-10 В, 0/4-20 мА), 1 аналоговый выход (0-10 В, 0/4-20 мА), 1 релейный выход, дискретные входы NPN/PNP</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">58</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">63</warehouse>
         <param name="Вес" unit="кг">1.47</param>
       </offer>
       <offer id="PD150A4075B">
@@ -57304,7 +57004,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PD150-A4075B-0001.webp</picture>
         <description>Преобразователь частоты PROMPOWER PD150-A4075B, номинальная мощность 7,5/11 кВт, напряжение питания 380 B, 3ф, номинальный ток 17/25 А, степень защиты IP20, встроенный ЭМС фильтр, встроенный тормозной модуль (прерыватель), встроенная панель управления, встроенный протокол Modbus RTU (RS485), 4 дискретных входа, 1 дискретный выход, 1 аналоговый вход (0-10 В, 0/4-20 мА), 1 аналоговый выход (0-10 В, 0/4-20 мА), 1 релейный выход, дискретные входы NPN/PNP</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">22</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">24</warehouse>
         <param name="Вес" unit="кг">1.47</param>
       </offer>
       <offer id="PD150AB022B">
@@ -57334,7 +57034,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PD150-AB015B-0001.webp</picture>
         <description>Преобразователь частоты PROMPOWER PD150-AB015B, номинальная мощность 1,5 кВт, напряжение питания 220 B, 1ф, номинальный ток 7 А, степень защиты IP20, встроенный ЭМС фильтр, встроенный тормозной модуль (прерыватель), встроенная панель управления, встроенный протокол Modbus RTU (RS485), 4 дискретных входа, 1 дискретный выход, 1 аналоговый вход (0-10 В, 0/4-20 мА), 1 аналоговый выход (0-10 В, 0/4-20 мА), 1 релейный выход, дискретные входы NPN/PNP</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">7</warehouse>
         <param name="Вес" unit="кг">0.75</param>
       </offer>
       <offer id="PD210A4150B">
@@ -57409,7 +57109,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/pd210-0_4-0_75_0000.webp</picture>
         <description>Преобразователь частоты PROMPOWER PD210-AB007B, номинальная мощность 0,75 кВт, напряжение питания 230 В, 1 фаза, номинальный ток 4 А, степень защиты IP20, встроенный ЭМС фильтр, встроенный тормозной модуль (прерыватель), встроенная панель управления, встроенный протокол Modbus RTU (RS485), 4 дискретных входа, 1 дискретный выход, 1 аналоговый вход (0-10 В, 0/4-20 мА), 1 аналоговый выход (0-10 В, 0/4-20 мА), 2 релейных выхода, дискретные входы NPN/PNP</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">33</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">28</warehouse>
         <param name="Вес" unit="кг">1</param>
       </offer>
       <offer id="PD210AB015B">
@@ -57484,7 +57184,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/pd210-4t-1_5-2_2-0000.webp</picture>
         <description>Преобразователь частоты PROMPOWER PD210-A4015B, номинальная мощность 1,5/2,2 кВт, напряжение питания 380 В, 3 фазы, номинальный ток 3,8/5,1 А, степень защиты IP20, встроенный ЭМС фильтр, встроенный тормозной модуль (прерыватель), встроенная панель управления, встроенный протокол Modbus RTU (RS485), 4 дискретных входа, 1 дискретный выход, 1 аналоговый вход (0-10 В, 0/4-20 мА), 1 аналоговый выход (0-10 В, 0/4-20 мА), 2 релейных выхода, дискретные входы NPN/PNP</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">3</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
         <param name="Вес" unit="кг">1</param>
       </offer>
       <offer id="PD210A4022B">
@@ -57514,7 +57214,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/pd210-4t-4-5_5-0000.webp</picture>
         <description>Преобразователь частоты PROMPOWER PD210-A4040B, номинальная мощность 4/5,5 кВт, напряжение питания 380 В, 3 фазы, номинальный ток 9,5/13 А, степень защиты IP20, встроенный ЭМС фильтр, встроенный тормозной модуль (прерыватель), встроенная панель управления, встроенный протокол Modbus RTU (RS485), 4 дискретных входа, 1 дискретный выход, 1 аналоговый вход (0-10 В, 0/4-20 мА), 1 аналоговый выход (0-10 В, 0/4-20 мА), 2 релейных выхода, дискретные входы NPN/PNP</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">129</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">119</warehouse>
         <param name="Вес" unit="кг">1.4</param>
       </offer>
       <offer id="PD210A4055B">
@@ -57574,7 +57274,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PD310-5_5-11KW_0001.webp</picture>
         <description>Преобразователь частоты PROMPOWER PD310-A4075B, номинальная мощность 7,5/11 кВт, напряжение питания 380 В, 3 фазы, номинальный ток 17/25 А, степень защиты IP20, встроенный ЭМС фильтр, встроенный тормозной модуль (прерыватель), встроенная панель управления, встроенный протокол Modbus RTU (RS485), 5 дискретных входов, 1 дискретный выход, 2 аналоговых входа (0-10 В, 0/4-20 мА), 1 аналоговый выход (0-10 В, 0/4-20 мА), 1 релейный выход, дискретные входы NPN/PNP</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">38</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">39</warehouse>
         <param name="Вес" unit="кг">2.3</param>
       </offer>
       <offer id="PD310A4100K">
@@ -57694,7 +57394,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PD310-15-22KW_0001.webp</picture>
         <description>Преобразователь частоты PROMPOWER PD310-A4150B, номинальная мощность 15/18,5  кВт, напряжение питания 380 В, 3 фазы, номинальный ток 32/37  А, степень защиты IP20, встроенный ЭМС фильтр, встроенный тормозной модуль (прерыватель), встроенная панель управления, встроенный протокол Modbus RTU (RS485), 5 дискретных входов, 1 дискретный выход, 2 аналоговых входа (0-10 В, 0/4-20 мА), 1 аналоговый выход (0-10 В, 0/4-20 мА), 1 релейный выход, дискретные входы NPN/PNP</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">15</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">13</warehouse>
         <param name="Вес" unit="кг">5.5</param>
       </offer>
       <offer id="PD310A416K">
@@ -57769,7 +57469,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PD310-15-22KW_0001.webp</picture>
         <description>Преобразователь частоты PROMPOWER PD310-A4220B, номинальная мощность 22/30  кВт, напряжение питания 380 В, 3 фазы, номинальный ток 45/60  А, степень защиты IP20, встроенный ЭМС фильтр, встроенный тормозной модуль (прерыватель), встроенная панель управления, встроенный протокол Modbus RTU (RS485), 5 дискретных входов, 1 дискретный выход, 2 аналоговых входа (0-10 В, 0/4-20 мА), 1 аналоговый выход (0-10 В, 0/4-20 мА), 1 релейный выход, дискретные входы NPN/PNP</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">43</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">42</warehouse>
         <param name="Вес" unit="кг">5.5</param>
       </offer>
       <offer id="PD310A422K">
@@ -57829,7 +57529,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PD310-30-37KW_0001.webp</picture>
         <description>Преобразователь частоты PROMPOWER PD310-A4300, номинальная мощность 30/37  кВт, напряжение питания 380 В, 3 фазы, номинальный ток 60/75  А, степень защиты IP20, встроенный ЭМС фильтр, встроенная панель управления, встроенный протокол Modbus RTU (RS485), 5 дискретных входов, 1 дискретный выход, 2 аналоговых входа (0-10 В, 0/4-20 мА), 1 аналоговый выход (0-10 В, 0/4-20 мА), 1 релейный выход, дискретные входы NPN/PNP</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">34</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">27</warehouse>
         <param name="Вес" unit="кг">13.3</param>
       </offer>
       <offer id="PD310A4300B">
@@ -57919,7 +57619,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PD310-30-37KW_0001.webp</picture>
         <description>Преобразователь частоты PROMPOWER PD310-A4370, номинальная мощность 37/45  кВт, напряжение питания 380 В, 3 фазы, номинальный ток 75/91  А, степень защиты IP20, встроенный ЭМС фильтр, встроенная панель управления, встроенный протокол Modbus RTU (RS485), 5 дискретных входов, 1 дискретный выход, 2 аналоговых входа (0-10 В, 0/4-20 мА), 1 аналоговый выход (0-10 В, 0/4-20 мА), 1 релейный выход, дискретные входы NPN/PNP</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">22</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">23</warehouse>
         <param name="Вес" unit="кг">13.3</param>
       </offer>
       <offer id="PD310A4370B">
@@ -58264,7 +57964,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PD310-90-110KW_0001.webp</picture>
         <description>Преобразователь частоты PROMPOWER PD310-A4900, номинальная мощность 90/110  кВт, напряжение питания 380 В, 3 фазы, номинальный ток 176/210  А, степень защиты IP20, встроенный ЭМС фильтр, встроенная панель управления, встроенный протокол Modbus RTU (RS485), 5 дискретных входов, 1 дискретный выход, 2 аналоговых входа (0-10 В, 0/4-20 мА), 1 аналоговый выход (0-10 В, 0/4-20 мА), 1 релейный выход, дискретные входы NPN/PNP</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">12</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">15</warehouse>
         <param name="Вес" unit="кг">36</param>
       </offer>
       <offer id="PD310A4900B">
@@ -58699,7 +58399,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PD310-0_75-3_7KW_0001.webp</picture>
         <description>Преобразователь частоты PROMPOWER PD310-AB015B, номинальная мощность 1,5 кВт, напряжение питания 220 В, 1 фаза, номинальный ток 7 А, степень защиты IP20, встроенный ЭМС фильтр, встроенный тормозной модуль (прерыватель), встроенная панель управления, встроенный протокол Modbus RTU (RS485), 5 дискретных входов, 1 дискретный выход, 2 аналоговых входа (0-10 В, 0/4-20 мА), 1 аналоговый выход (0-10 В, 0/4-20 мА), 1 релейный выход, дискретные входы NPN/PNP</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">37</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">39</warehouse>
         <param name="Вес" unit="кг">1.2</param>
       </offer>
       <offer id="PD310AB022B">
@@ -58714,7 +58414,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PD310-0_75-3_7KW_0001.webp</picture>
         <description>Преобразователь частоты PROMPOWER PD310-AB022B, номинальная мощность 2,2 кВт, напряжение питания 220 В, 1 фаза, номинальный ток 9,6 А, степень защиты IP20, встроенный ЭМС фильтр, встроенный тормозной модуль (прерыватель), встроенная панель управления, встроенный протокол Modbus RTU (RS485), 5 дискретных входов, 1 дискретный выход, 2 аналоговых входа (0-10 В, 0/4-20 мА), 1 аналоговый выход (0-10 В, 0/4-20 мА), 1 релейный выход, дискретные входы NPN/PNP</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">45</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">44</warehouse>
         <param name="Вес" unit="кг">1.2</param>
       </offer>
       <offer id="PD310AB037B">
@@ -58774,7 +58474,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PD310-0_75-3_7KW_0001.webp</picture>
         <description>Преобразователь частоты PROMPOWER PD310-A4007B, номинальная мощность 0,75/1,5 кВт, напряжение питания 380 В, 3 фазы, номинальный ток 2,5/3,8 А, степень защиты IP20, встроенный ЭМС фильтр, встроенный тормозной модуль (прерыватель), встроенная панель управления, встроенный протокол Modbus RTU (RS485), 5 дискретных входов, 1 дискретный выход, 2 аналоговых входа (0-10 В, 0/4-20 мА), 1 аналоговый выход (0-10 В, 0/4-20 мА), 1 релейный выход, дискретные входы NPN/PNP</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">57</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">56</warehouse>
         <param name="Вес" unit="кг">1.2</param>
       </offer>
       <offer id="PD310A4015B">
@@ -58789,7 +58489,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PD310-0_75-3_7KW_0001.webp</picture>
         <description>Преобразователь частоты PROMPOWER PD310-A4015B, номинальная мощность 1,5/2,2 кВт, напряжение питания 380 В, 3 фазы, номинальный ток 3,8/5,1 А, степень защиты IP20, встроенный ЭМС фильтр, встроенный тормозной модуль (прерыватель), встроенная панель управления, встроенный протокол Modbus RTU (RS485), 5 дискретных входов, 1 дискретный выход, 2 аналоговых входа (0-10 В, 0/4-20 мА), 1 аналоговый выход (0-10 В, 0/4-20 мА), 1 релейный выход, дискретные входы NPN/PNP</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">80</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">79</warehouse>
         <param name="Вес" unit="кг">1.2</param>
       </offer>
       <offer id="PD310A4022B">
@@ -59526,7 +59226,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/P0000.webp</picture>
         <description>Промышленный коммутатор PROMPOWER PPS-1G0612, 6 портов, 4*10/100/1000M RJ45 портов с поддержкой POE (30 Вт на порт) + 2*10/100/1000M uplink, напряжение питания: DC12-48V</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">187</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">211</warehouse>
         <param name="Вес" unit="кг">0.8</param>
       </offer>
       <offer id="PPS1G18230">
@@ -60283,7 +59983,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PG2RV-SR700_DC24_0000.webp</picture>
         <description>Ультратонкое реле PG2RV-SR700 DC24, винтовые клеммы, номинальный ток 6А, управление 24VDC</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">7878</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">7858</warehouse>
         <param name="Вес" unit="кг">0.05</param>
       </offer>
       <offer id="PG2RVSR700DC12">
@@ -60313,7 +60013,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PG2RV-SR700_AC230_V0_0000.webp</picture>
         <description>Ультратонкое реле PG2RV-SR700 AC230, винтовые клеммы, номинальный ток 6А, управление 220VAC</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">9234</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">9214</warehouse>
         <param name="Вес" unit="кг">0.05</param>
       </offer>
       <offer id="PG2RVSR500AC230">
@@ -68208,26 +67908,11 @@
         <description>PSD5C2-422P0-PTA Сервопривод серии PSD5. 22 кВт, 3х400В, импульсное управление, управление по шине EtherCat</description>
         <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
       </offer>
-      <offer id="PDINL1015">
-        <vendorCode>PDINL1015</vendorCode>
-        <name>PD-INL-1,0-15</name>
-        <categoryId>40</categoryId>
-        <price>16694</price>
-        <vat>7</vat>
-        <step-quantity>1</step-quantity>
-        <preorder>1</preorder>
-        <brand>Prompower</brand>
-        <vendor>Prompower</vendor>
-        <picture>https://prompower.ru/products/prompower/PD-INL-0_75-20_0001.webp</picture>
-        <description>PD-INL-1,0-15, дроссель 3-фазный сетевой, падение напряжения 2%, номинальное напряжение 400В, индуктивность 1 мГн, номинальный ток 15А, частота сети 50 Гц, степень защиты IP00</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
-        <param name="Вес" unit="кг">5.6</param>
-      </offer>
       <offer id="PDINL09830">
         <vendorCode>PDINL09830</vendorCode>
         <name>PD-INL-0,98-30</name>
         <categoryId>40</categoryId>
-        <price>19441</price>
+        <price>19440</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -68242,7 +67927,7 @@
         <vendorCode>PDINL08236</vendorCode>
         <name>PD-INL-0,82-36</name>
         <categoryId>40</categoryId>
-        <price>21439</price>
+        <price>25200</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -68257,7 +67942,7 @@
         <vendorCode>PDINL07520</vendorCode>
         <name>PD-INL-0,75-20</name>
         <categoryId>40</categoryId>
-        <price>16711</price>
+        <price>15416</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -68272,7 +67957,7 @@
         <vendorCode>PDINL0630</vendorCode>
         <name>PD-INL-0,6-30</name>
         <categoryId>40</categoryId>
-        <price>18454</price>
+        <price>15776</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -68287,7 +67972,7 @@
         <vendorCode>PDINL05950</vendorCode>
         <name>PD-INL-0,59-50</name>
         <categoryId>40</categoryId>
-        <price>22204</price>
+        <price>26098</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -68302,7 +67987,7 @@
         <vendorCode>PDINL04960</vendorCode>
         <name>PD-INL-0,49-60</name>
         <categoryId>40</categoryId>
-        <price>31567</price>
+        <price>31569</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -68317,7 +68002,7 @@
         <vendorCode>PDINL04270</vendorCode>
         <name>PD-INL-0,42-70</name>
         <categoryId>40</categoryId>
-        <price>37878</price>
+        <price>37876</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -68332,7 +68017,7 @@
         <vendorCode>PDINL04240</vendorCode>
         <name>PD-INL-0,42-40</name>
         <categoryId>40</categoryId>
-        <price>19338</price>
+        <price>20887</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -68347,7 +68032,7 @@
         <vendorCode>PDINL03550</vendorCode>
         <name>PD-INL-0,35-50</name>
         <categoryId>40</categoryId>
-        <price>19636</price>
+        <price>20904</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -68362,7 +68047,7 @@
         <vendorCode>PDINL00121600</vendorCode>
         <name>PD-INL-0,012-1600</name>
         <categoryId>40</categoryId>
-        <price>337598</price>
+        <price>323708</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -68377,7 +68062,7 @@
         <vendorCode>PDINL03390</vendorCode>
         <name>PD-INL-0,33-90</name>
         <categoryId>40</categoryId>
-        <price>38515</price>
+        <price>38520</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -68392,7 +68077,7 @@
         <vendorCode>PDINL027110</vendorCode>
         <name>PD-INL-0,27-110</name>
         <categoryId>40</categoryId>
-        <price>42895</price>
+        <price>42894</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -68407,7 +68092,7 @@
         <vendorCode>PDINL024120</vendorCode>
         <name>PD-INL-0,24-120</name>
         <categoryId>40</categoryId>
-        <price>43320</price>
+        <price>43313</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -68422,7 +68107,7 @@
         <vendorCode>PDINL02150</vendorCode>
         <name>PD-INL-0,2-150</name>
         <categoryId>40</categoryId>
-        <price>48584</price>
+        <price>48582</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -68437,7 +68122,7 @@
         <vendorCode>PDINL00111200</vendorCode>
         <name>PD-INL-0,011-1200</name>
         <categoryId>40</categoryId>
-        <price>259887</price>
+        <price>259893</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -68452,7 +68137,7 @@
         <vendorCode>PDINL01990</vendorCode>
         <name>PD-INL-0,19-90</name>
         <categoryId>40</categoryId>
-        <price>28285</price>
+        <price>22953</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -68467,7 +68152,7 @@
         <vendorCode>PDINL01980</vendorCode>
         <name>PD-INL-0,19-80</name>
         <categoryId>40</categoryId>
-        <price>28200</price>
+        <price>22953</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -68482,7 +68167,7 @@
         <vendorCode>PDINL385</vendorCode>
         <name>PD-INL-3,8-5</name>
         <categoryId>40</categoryId>
-        <price>13709</price>
+        <price>14128</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -68497,7 +68182,7 @@
         <vendorCode>PDINL368</vendorCode>
         <name>PD-INL-3,6-8</name>
         <categoryId>40</categoryId>
-        <price>15282</price>
+        <price>15780</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -68512,7 +68197,7 @@
         <vendorCode>PDINL2412</vendorCode>
         <name>PD-INL-2,4-12</name>
         <categoryId>40</categoryId>
-        <price>15699</price>
+        <price>16158</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -68527,7 +68212,7 @@
         <vendorCode>PDINL1816</vendorCode>
         <name>PD-INL-1,8-16</name>
         <categoryId>40</categoryId>
-        <price>16932</price>
+        <price>17081</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -68542,7 +68227,7 @@
         <vendorCode>PDINL0044400</vendorCode>
         <name>PD-INL-0,044-400</name>
         <categoryId>40</categoryId>
-        <price>84599</price>
+        <price>71911</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -68557,7 +68242,7 @@
         <vendorCode>PDINL0047630</vendorCode>
         <name>PD-INL-0,047-630</name>
         <categoryId>40</categoryId>
-        <price>127443</price>
+        <price>127445</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -68572,7 +68257,7 @@
         <vendorCode>PDINL005290</vendorCode>
         <name>PD-INL-0,05-290</name>
         <categoryId>40</categoryId>
-        <price>57148</price>
+        <price>48576</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -68587,7 +68272,7 @@
         <vendorCode>PDINL005330</vendorCode>
         <name>PD-INL-0,05-330</name>
         <categoryId>40</categoryId>
-        <price>58679</price>
+        <price>49877</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -68602,7 +68287,7 @@
         <vendorCode>PDINL0059500</vendorCode>
         <name>PD-INL-0,059-500</name>
         <categoryId>40</categoryId>
-        <price>115121</price>
+        <price>115124</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -68617,7 +68302,7 @@
         <vendorCode>PDINL0065250</vendorCode>
         <name>PD-INL-0,065-250</name>
         <categoryId>40</categoryId>
-        <price>51612</price>
+        <price>43869</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -68632,7 +68317,7 @@
         <vendorCode>PDINL0074400</vendorCode>
         <name>PD-INL-0,074-400</name>
         <categoryId>40</categoryId>
-        <price>101897</price>
+        <price>101899</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -68647,7 +68332,7 @@
         <vendorCode>PDINL008200</vendorCode>
         <name>PD-INL-0,08-200</name>
         <categoryId>40</categoryId>
-        <price>48924</price>
+        <price>41586</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -68662,7 +68347,7 @@
         <vendorCode>PDINL0092320</vendorCode>
         <name>PD-INL-0,092-320</name>
         <categoryId>40</categoryId>
-        <price>93682</price>
+        <price>93677</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -68677,7 +68362,7 @@
         <vendorCode>PDINL011150</vendorCode>
         <name>PD-INL-0,11-150</name>
         <categoryId>40</categoryId>
-        <price>39859</price>
+        <price>35872</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -68692,7 +68377,7 @@
         <vendorCode>PDINL011260</vendorCode>
         <name>PD-INL-0,11-260</name>
         <categoryId>40</categoryId>
-        <price>69551</price>
+        <price>69545</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -68707,7 +68392,7 @@
         <vendorCode>PDINL1510</vendorCode>
         <name>PD-INL-1,5-10</name>
         <categoryId>40</categoryId>
-        <price>14355</price>
+        <price>14329</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -68722,7 +68407,7 @@
         <vendorCode>PDINL013120</vendorCode>
         <name>PD-INL-0,13-120</name>
         <categoryId>40</categoryId>
-        <price>29025</price>
+        <price>27821</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -68737,7 +68422,7 @@
         <vendorCode>PDINL013220</vendorCode>
         <name>PD-INL-0,13-220</name>
         <categoryId>40</categoryId>
-        <price>64470</price>
+        <price>64467</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -68752,7 +68437,7 @@
         <vendorCode>PDINL02860</vendorCode>
         <name>PD-INL-0,28-60</name>
         <categoryId>40</categoryId>
-        <price>28115</price>
+        <price>22853</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -68767,7 +68452,7 @@
         <vendorCode>PDINL12025</vendorCode>
         <name>PD-INL-1,2-25</name>
         <categoryId>40</categoryId>
-        <price>19338</price>
+        <price>19339</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -68782,7 +68467,7 @@
         <vendorCode>PDINL016180</vendorCode>
         <name>PD-INL-0,16-180</name>
         <categoryId>40</categoryId>
-        <price>52802</price>
+        <price>52798</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -68797,7 +68482,7 @@
         <vendorCode>PDINL00241250</vendorCode>
         <name>PD-INL-0,024-1250</name>
         <categoryId>40</categoryId>
-        <price>388513</price>
+        <price>388518</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -68812,7 +68497,7 @@
         <vendorCode>PDINL0025600</vendorCode>
         <name>PD-INL-0,025-600</name>
         <categoryId>40</categoryId>
-        <price>95374</price>
+        <price>85837</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -68827,7 +68512,7 @@
         <vendorCode>PDINL0025660</vendorCode>
         <name>PD-INL-0,025-660</name>
         <categoryId>40</categoryId>
-        <price>97883</price>
+        <price>88096</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -68842,7 +68527,7 @@
         <vendorCode>PDINL0025800</vendorCode>
         <name>PD-INL-0,025-800</name>
         <categoryId>40</categoryId>
-        <price>115351</price>
+        <price>103815</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -68857,7 +68542,7 @@
         <vendorCode>PDINL00271100</vendorCode>
         <name>PD-INL-0,027-1100</name>
         <categoryId>40</categoryId>
-        <price>338185</price>
+        <price>347305</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -68872,7 +68557,7 @@
         <vendorCode>PDINL00291000</vendorCode>
         <name>PD-INL-0,029-1000</name>
         <categoryId>40</categoryId>
-        <price>304177</price>
+        <price>344415</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -68887,7 +68572,7 @@
         <vendorCode>PDINL0033900</vendorCode>
         <name>PD-INL-0,033-900</name>
         <categoryId>40</categoryId>
-        <price>273834</price>
+        <price>274172</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -68902,7 +68587,7 @@
         <vendorCode>PDINL0035490</vendorCode>
         <name>PD-INL-0,035-490</name>
         <categoryId>40</categoryId>
-        <price>94643</price>
+        <price>85182</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -68917,7 +68602,7 @@
         <vendorCode>PDINL0035530</vendorCode>
         <name>PD-INL-0,035-530</name>
         <categoryId>40</categoryId>
-        <price>94864</price>
+        <price>85266</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -68932,7 +68617,7 @@
         <vendorCode>PDINL0037800</vendorCode>
         <name>PD-INL-0,037-800</name>
         <categoryId>40</categoryId>
-        <price>215623</price>
+        <price>215618</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -68947,7 +68632,7 @@
         <vendorCode>PDINL0042700</vendorCode>
         <name>PD-INL-0,042-700</name>
         <categoryId>40</categoryId>
-        <price>214339</price>
+        <price>214338</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -68962,7 +68647,7 @@
         <vendorCode>PDINL257</vendorCode>
         <name>PD-INL-2,5-7</name>
         <categoryId>40</categoryId>
-        <price>13921</price>
+        <price>14329</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -68977,7 +68662,7 @@
         <vendorCode>PDINL496</vendorCode>
         <name>PD-INL-4,9-6</name>
         <categoryId>40</categoryId>
-        <price>14142</price>
+        <price>14757</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -68988,56 +68673,11 @@
         <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
         <param name="Вес" unit="кг">5</param>
       </offer>
-      <offer id="PDSIN6125">
-        <vendorCode>PDSIN6125</vendorCode>
-        <name>PD-SIN-61-2,5</name>
-        <categoryId>41</categoryId>
-        <price>42478</price>
-        <vat>7</vat>
-        <step-quantity>1</step-quantity>
-        <preorder>1</preorder>
-        <brand>Prompower</brand>
-        <vendor>Prompower</vendor>
-        <picture>https://prompower.ru/products/prompower/PD-SIN-4_2-13_0001.webp</picture>
-        <description>PD-SIN-61-2,5, синус-фильтр, номинальное напряжение 690В, индуктивность 61 мГн, номинальный ток 2,5А,  емкость 1,5 мкФ, частота сети 50 Гц, частота ШИМ 3…8 кГц, степень защиты IP00, кабельная линия до 400 м</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
-        <param name="Вес" unit="кг">8</param>
-      </offer>
-      <offer id="PDSIN5210">
-        <vendorCode>PDSIN5210</vendorCode>
-        <name>PD-SIN-5,2-10</name>
-        <categoryId>41</categoryId>
-        <price>53304</price>
-        <vat>7</vat>
-        <step-quantity>1</step-quantity>
-        <preorder>1</preorder>
-        <brand>Prompower</brand>
-        <vendor>Prompower</vendor>
-        <picture>https://prompower.ru/products/prompower/PD-SIN-4_2-13_0001.webp</picture>
-        <description>PD-SIN-5,2-10, синус-фильтр, номинальное напряжение 500В, индуктивность 5,2 мГн, номинальный ток 10А,  емкость 6,8 мкФ, частота сети 50 Гц, частота ШИМ 3…8 кГц, степень защиты IP00, кабельная линия до 2000 м</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
-        <param name="Вес" unit="кг">8</param>
-      </offer>
-      <offer id="PDSIN43535">
-        <vendorCode>PDSIN43535</vendorCode>
-        <name>PD-SIN-43,5-3,5</name>
-        <categoryId>41</categoryId>
-        <price>45514</price>
-        <vat>7</vat>
-        <step-quantity>1</step-quantity>
-        <preorder>1</preorder>
-        <brand>Prompower</brand>
-        <vendor>Prompower</vendor>
-        <picture>https://prompower.ru/products/prompower/PD-SIN-4_2-13_0001.webp</picture>
-        <description>PD-SIN-43,5-3,5, синус-фильтр, номинальное напряжение 690В, индуктивность 43,5 мГн, номинальный ток 3,5А,  емкость 1,5 мкФ, частота сети 50 Гц, частота ШИМ 3…8 кГц, степень защиты IP00, кабельная линия до 400 м</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
-        <param name="Вес" unit="кг">10</param>
-      </offer>
       <offer id="PDSIN4213">
         <vendorCode>PDSIN4213</vendorCode>
         <name>PD-SIN-4,2-13</name>
         <categoryId>41</categoryId>
-        <price>47530</price>
+        <price>38508</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -69052,7 +68692,7 @@
         <vendorCode>PDSIN4210</vendorCode>
         <name>PD-SIN-4,2-10</name>
         <categoryId>41</categoryId>
-        <price>47581</price>
+        <price>33844</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -69067,7 +68707,7 @@
         <vendorCode>PDSIN3518</vendorCode>
         <name>PD-SIN-3,5-18</name>
         <categoryId>41</categoryId>
-        <price>54801</price>
+        <price>46577</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -69078,41 +68718,11 @@
         <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
         <param name="Вес" unit="кг">11.5</param>
       </offer>
-      <offer id="PDSIN33545">
-        <vendorCode>PDSIN33545</vendorCode>
-        <name>PD-SIN-33,5-4,5</name>
-        <categoryId>41</categoryId>
-        <price>46620</price>
-        <vat>7</vat>
-        <step-quantity>1</step-quantity>
-        <preorder>1</preorder>
-        <brand>Prompower</brand>
-        <vendor>Prompower</vendor>
-        <picture>https://prompower.ru/products/prompower/PD-SIN-4_2-13_0001.webp</picture>
-        <description>PD-SIN-33,5-4,5, синус-фильтр, номинальное напряжение 690В, индуктивность 33,5 мГн, номинальный ток 4,5А,  емкость 1,5 мкФ, частота сети 50 Гц, частота ШИМ 3…8 кГц, степень защиты IP00, кабельная линия до 400 м</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
-        <param name="Вес" unit="кг">12</param>
-      </offer>
-      <offer id="PDSIN3117">
-        <vendorCode>PDSIN3117</vendorCode>
-        <name>PD-SIN-3,1-17</name>
-        <categoryId>41</categoryId>
-        <price>65627</price>
-        <vat>7</vat>
-        <step-quantity>1</step-quantity>
-        <preorder>1</preorder>
-        <brand>Prompower</brand>
-        <vendor>Prompower</vendor>
-        <picture>https://prompower.ru/products/prompower/PD-SIN-4_2-13_0001.webp</picture>
-        <description>PD-SIN-3,1-17, синус-фильтр, номинальное напряжение 500В, индуктивность 3,1 мГн, номинальный ток 17А,  емкость 10 мкФ, частота сети 50 Гц, частота ШИМ 3…8 кГц, степень защиты IP00, кабельная линия до 2000 м</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
-        <param name="Вес" unit="кг">10</param>
-      </offer>
       <offer id="PDSIN232">
         <vendorCode>PDSIN232</vendorCode>
         <name>PD-SIN-2-32</name>
         <categoryId>41</categoryId>
-        <price>90034</price>
+        <price>73831</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -69127,7 +68737,7 @@
         <vendorCode>PDSIN22425</vendorCode>
         <name>PD-SIN-22,4-2,5</name>
         <categoryId>41</categoryId>
-        <price>38252</price>
+        <price>31953</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -69138,56 +68748,11 @@
         <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
         <param name="Вес" unit="кг">5</param>
       </offer>
-      <offer id="PDSIN198">
-        <vendorCode>PDSIN198</vendorCode>
-        <name>PD-SIN-19-8</name>
-        <categoryId>41</categoryId>
-        <price>60150</price>
-        <vat>7</vat>
-        <step-quantity>1</step-quantity>
-        <preorder>1</preorder>
-        <brand>Prompower</brand>
-        <vendor>Prompower</vendor>
-        <picture>https://prompower.ru/products/prompower/PD-SIN-4_2-13_0001.webp</picture>
-        <description>PD-SIN-19-8, синус-фильтр, номинальное напряжение 690В, индуктивность 19 мГн, номинальный ток 8А,  емкость 1,5 мкФ, частота сети 50 Гц, частота ШИМ 3…8 кГц, степень защиты IP00, кабельная линия до 400 м</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
-        <param name="Вес" unit="кг">18</param>
-      </offer>
-      <offer id="PDSIN1638">
-        <vendorCode>PDSIN1638</vendorCode>
-        <name>PD-SIN-1,6-38</name>
-        <categoryId>41</categoryId>
-        <price>125428</price>
-        <vat>7</vat>
-        <step-quantity>1</step-quantity>
-        <preorder>1</preorder>
-        <brand>Prompower</brand>
-        <vendor>Prompower</vendor>
-        <picture>https://prompower.ru/products/prompower/PD-SIN-0_2-410_0001.webp</picture>
-        <description>PD-SIN-1,6-38, синус-фильтр, номинальное напряжение 500В, индуктивность 1,6 мГн, номинальный ток 38А,  емкость 10 мкФ, частота сети 50 Гц, частота ШИМ 3…8 кГц, степень защиты IP00, кабельная линия до 2000 м</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
-        <param name="Вес" unit="кг">27</param>
-      </offer>
-      <offer id="PDSIN07575">
-        <vendorCode>PDSIN07575</vendorCode>
-        <name>PD-SIN-0,75-75</name>
-        <categoryId>41</categoryId>
-        <price>172686</price>
-        <vat>7</vat>
-        <step-quantity>1</step-quantity>
-        <preorder>1</preorder>
-        <brand>Prompower</brand>
-        <vendor>Prompower</vendor>
-        <picture>https://prompower.ru/products/prompower/PD-SIN-0_2-410_0001.webp</picture>
-        <description>PD-SIN-0,75-75, синус-фильтр, номинальное напряжение 500В, индуктивность 0,75 мГн, номинальный ток 75А,  емкость 33 мкФ, частота сети 50 Гц, частота ШИМ 3…8 кГц, степень защиты IP00, кабельная линия до 2000 м</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
-        <param name="Вес" unit="кг">50</param>
-      </offer>
       <offer id="PDSIN15842">
         <vendorCode>PDSIN15842</vendorCode>
         <name>PD-SIN-1,58-42</name>
         <categoryId>41</categoryId>
-        <price>94966</price>
+        <price>77871</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -69202,7 +68767,7 @@
         <vendorCode>PDSIN1548</vendorCode>
         <name>PD-SIN-1,5-48</name>
         <categoryId>41</categoryId>
-        <price>95748</price>
+        <price>81389</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -69213,26 +68778,11 @@
         <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
         <param name="Вес" unit="кг">36</param>
       </offer>
-      <offer id="PDSIN1345">
-        <vendorCode>PDSIN1345</vendorCode>
-        <name>PD-SIN-13-4,5</name>
-        <categoryId>41</categoryId>
-        <price>52751</price>
-        <vat>7</vat>
-        <step-quantity>1</step-quantity>
-        <preorder>1</preorder>
-        <brand>Prompower</brand>
-        <vendor>Prompower</vendor>
-        <picture>https://prompower.ru/products/prompower/PD-SIN-4_2-13_0001.webp</picture>
-        <description>PD-SIN-13-4,5, синус-фильтр, номинальное напряжение 500В, индуктивность 13 мГн, номинальный ток 4,5А,  емкость 2 мкФ, частота сети 50 Гц, частота ШИМ 3…8 кГц, степень защиты IP00, кабельная линия до 2000 м</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
-        <param name="Вес" unit="кг">6</param>
-      </offer>
       <offer id="PDSIN1160">
         <vendorCode>PDSIN1160</vendorCode>
         <name>PD-SIN-1,1-60</name>
         <categoryId>41</categoryId>
-        <price>121057</price>
+        <price>102897</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -69243,41 +68793,11 @@
         <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
         <param name="Вес" unit="кг">40</param>
       </offer>
-      <offer id="PDSIN1150">
-        <vendorCode>PDSIN1150</vendorCode>
-        <name>PD-SIN-1-150</name>
-        <categoryId>41</categoryId>
-        <price>191610</price>
-        <vat>7</vat>
-        <step-quantity>1</step-quantity>
-        <preorder>1</preorder>
-        <brand>Prompower</brand>
-        <vendor>Prompower</vendor>
-        <picture>https://prompower.ru/products/prompower/PD-SIN-0_2-410_0001.webp</picture>
-        <description>PD-SIN-1-150, синус-фильтр, номинальное напряжение 690В, индуктивность 1 мГн, номинальный ток 150А,  емкость 10 мкФ, частота сети 50 Гц, частота ШИМ 3…8 кГц, степень защиты IP00, кабельная линия до 400 м</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
-        <param name="Вес" unit="кг">205</param>
-      </offer>
-      <offer id="PDSIN1148">
-        <vendorCode>PDSIN1148</vendorCode>
-        <name>PD-SIN-1,1-48</name>
-        <categoryId>41</categoryId>
-        <price>126670</price>
-        <vat>7</vat>
-        <step-quantity>1</step-quantity>
-        <preorder>1</preorder>
-        <brand>Prompower</brand>
-        <vendor>Prompower</vendor>
-        <picture>https://prompower.ru/products/prompower/PD-SIN-0_2-410_0001.webp</picture>
-        <description>PD-SIN-1,1-48, синус-фильтр, номинальное напряжение 500В, индуктивность 1,1 мГн, номинальный ток 48А,  емкость 18 мкФ, частота сети 50 Гц, частота ШИМ 3…8 кГц, степень защиты IP00, кабельная линия до 2000 м</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
-        <param name="Вес" unit="кг">38</param>
-      </offer>
       <offer id="PDSIN07110">
         <vendorCode>PDSIN07110</vendorCode>
         <name>PD-SIN-0,7-110</name>
         <categoryId>41</categoryId>
-        <price>156808</price>
+        <price>133285</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -69292,7 +68812,7 @@
         <vendorCode>PDSIN1145</vendorCode>
         <name>PD-SIN-11-4,5</name>
         <categoryId>41</categoryId>
-        <price>39868</price>
+        <price>32104</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -69307,7 +68827,7 @@
         <vendorCode>PDSIN0975</vendorCode>
         <name>PD-SIN-0,9-75</name>
         <categoryId>41</categoryId>
-        <price>121150</price>
+        <price>102982</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -69322,7 +68842,7 @@
         <vendorCode>PDSIN0890</vendorCode>
         <name>PD-SIN-0,8-90</name>
         <categoryId>41</categoryId>
-        <price>128239</price>
+        <price>108997</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -69333,41 +68853,11 @@
         <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
         <param name="Вес" unit="кг">47</param>
       </offer>
-      <offer id="PDSIN08562">
-        <vendorCode>PDSIN08562</vendorCode>
-        <name>PD-SIN-0,85-62</name>
-        <categoryId>41</categoryId>
-        <price>169573</price>
-        <vat>7</vat>
-        <step-quantity>1</step-quantity>
-        <preorder>1</preorder>
-        <brand>Prompower</brand>
-        <vendor>Prompower</vendor>
-        <picture>https://prompower.ru/products/prompower/PD-SIN-0_2-410_0001.webp</picture>
-        <description>PD-SIN-0,85-62, синус-фильтр, номинальное напряжение 500В, индуктивность 0,85 мГн, номинальный ток 62А,  емкость 33 мкФ, частота сети 50 Гц, частота ШИМ 3…8 кГц, степень защиты IP00, кабельная линия до 2000 м</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
-        <param name="Вес" unit="кг">42</param>
-      </offer>
-      <offer id="PDSIN085180">
-        <vendorCode>PDSIN085180</vendorCode>
-        <name>PD-SIN-0,85-180</name>
-        <categoryId>41</categoryId>
-        <price>425353</price>
-        <vat>7</vat>
-        <step-quantity>1</step-quantity>
-        <preorder>1</preorder>
-        <brand>Prompower</brand>
-        <vendor>Prompower</vendor>
-        <picture>https://prompower.ru/products/prompower/PD-SIN-0_2-410_0001.webp</picture>
-        <description>PD-SIN-0,85-180, синус-фильтр, номинальное напряжение 690В, индуктивность 0,85 мГн, номинальный ток 180А,  емкость 12 мкФ, частота сети 50 Гц, частота ШИМ 3…8 кГц, степень защиты IP00, кабельная линия до 400 м</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
-        <param name="Вес" unit="кг">230</param>
-      </offer>
       <offer id="PDSIN728">
         <vendorCode>PDSIN728</vendorCode>
         <name>PD-SIN-7,2-8</name>
         <categoryId>41</categoryId>
-        <price>47496</price>
+        <price>33835</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -69378,41 +68868,11 @@
         <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
         <param name="Вес" unit="кг">7.5</param>
       </offer>
-      <offer id="PDSIN698">
-        <vendorCode>PDSIN698</vendorCode>
-        <name>PD-SIN-6,9-8</name>
-        <categoryId>41</categoryId>
-        <price>53100</price>
-        <vat>7</vat>
-        <step-quantity>1</step-quantity>
-        <preorder>1</preorder>
-        <brand>Prompower</brand>
-        <vendor>Prompower</vendor>
-        <picture>https://prompower.ru/products/prompower/PD-SIN-4_2-13_0001.webp</picture>
-        <description>PD-SIN-6,9-8, синус-фильтр, номинальное напряжение 500В, индуктивность 6,9 мГн, номинальный ток 8А,  емкость 5 мкФ, частота сети 50 Гц, частота ШИМ 3…8 кГц, степень защиты IP00, кабельная линия до 2000 м</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
-        <param name="Вес" unit="кг">6</param>
-      </offer>
-      <offer id="PDSIN056270">
-        <vendorCode>PDSIN056270</vendorCode>
-        <name>PD-SIN-0,56-270</name>
-        <categoryId>41</categoryId>
-        <price>541078</price>
-        <vat>7</vat>
-        <step-quantity>1</step-quantity>
-        <preorder>1</preorder>
-        <brand>Prompower</brand>
-        <vendor>Prompower</vendor>
-        <picture>https://prompower.ru/products/prompower/PD-SIN-0_2-410_0001.webp</picture>
-        <description>PD-SIN-0,56-270, синус-фильтр, номинальное напряжение 690В, индуктивность 0,56 мГн, номинальный ток 270А,  емкость 18 мкФ, частота сети 50 Гц, частота ШИМ 3…8 кГц, степень защиты IP00, кабельная линия до 400 м</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
-        <param name="Вес" unit="кг">280</param>
-      </offer>
       <offer id="PDSIN05150">
         <vendorCode>PDSIN05150</vendorCode>
         <name>PD-SIN-0,5-150</name>
         <categoryId>41</categoryId>
-        <price>162370</price>
+        <price>138013</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -69423,26 +68883,11 @@
         <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
         <param name="Вес" unit="кг">77</param>
       </offer>
-      <offer id="PDSIN05115">
-        <vendorCode>PDSIN05115</vendorCode>
-        <name>PD-SIN-0,5-115</name>
-        <categoryId>41</categoryId>
-        <price>204865</price>
-        <vat>7</vat>
-        <step-quantity>1</step-quantity>
-        <preorder>1</preorder>
-        <brand>Prompower</brand>
-        <vendor>Prompower</vendor>
-        <picture>https://prompower.ru/products/prompower/PD-SIN-0_2-410_0001.webp</picture>
-        <description>PD-SIN-0,5-115, синус-фильтр, номинальное напряжение 500В, индуктивность 0,5 мГн, номинальный ток 115А,  емкость 20 мкФ, частота сети 50 Гц, частота ШИМ 3…8 кГц, степень защиты IP00, кабельная линия до 2000 м</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
-        <param name="Вес" unit="кг">69</param>
-      </offer>
       <offer id="PDSIN04210">
         <vendorCode>PDSIN04210</vendorCode>
         <name>PD-SIN-0,4-210</name>
         <categoryId>41</categoryId>
-        <price>235974</price>
+        <price>212373</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -69457,7 +68902,7 @@
         <vendorCode>PDSIN04180</vendorCode>
         <name>PD-SIN-0,4-180</name>
         <categoryId>41</categoryId>
-        <price>215045</price>
+        <price>193537</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -69472,7 +68917,7 @@
         <vendorCode>PDSIN03325</vendorCode>
         <name>PD-SIN-0,3-325</name>
         <categoryId>41</categoryId>
-        <price>476761</price>
+        <price>476758</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -69487,7 +68932,7 @@
         <vendorCode>PDSIN03270</vendorCode>
         <name>PD-SIN-0,3-270</name>
         <categoryId>41</categoryId>
-        <price>310564</price>
+        <price>263975</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -69498,41 +68943,11 @@
         <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
         <param name="Вес" unit="кг">160</param>
       </offer>
-      <offer id="PDSIN032480">
-        <vendorCode>PDSIN032480</vendorCode>
-        <name>PD-SIN-0,32-480</name>
-        <categoryId>41</categoryId>
-        <price>662228</price>
-        <vat>7</vat>
-        <step-quantity>1</step-quantity>
-        <preorder>1</preorder>
-        <brand>Prompower</brand>
-        <vendor>Prompower</vendor>
-        <picture>https://prompower.ru/products/prompower/PD-SIN-0_2-410_0001.webp</picture>
-        <description>PD-SIN-0,32-480, синус-фильтр, номинальное напряжение 690В, индуктивность 0,32 мГн, номинальный ток 480А,  емкость 36 мкФ, частота сети 50 Гц, частота ШИМ 3…8 кГц, степень защиты IP00, кабельная линия до 400 м</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
-        <param name="Вес" unit="кг">430</param>
-      </offer>
-      <offer id="PDSIN03180">
-        <vendorCode>PDSIN03180</vendorCode>
-        <name>PD-SIN-0,3-180</name>
-        <categoryId>41</categoryId>
-        <price>230225</price>
-        <vat>7</vat>
-        <step-quantity>1</step-quantity>
-        <preorder>1</preorder>
-        <brand>Prompower</brand>
-        <vendor>Prompower</vendor>
-        <picture>https://prompower.ru/products/prompower/PD-SIN-0_2-410_0001.webp</picture>
-        <description>PD-SIN-0,3-180, синус-фильтр, номинальное напряжение 500В, индуктивность 0,3 мГн, номинальный ток 180А,  емкость 33 мкФ, частота сети 50 Гц, частота ШИМ 3…8 кГц, степень защиты IP00, кабельная линия до 2000 м</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
-        <param name="Вес" unit="кг">100</param>
-      </offer>
       <offer id="PDSIN02410">
         <vendorCode>PDSIN02410</vendorCode>
         <name>PD-SIN-0,2-410</name>
         <categoryId>41</categoryId>
-        <price>478802</price>
+        <price>490635</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -69543,26 +68958,11 @@
         <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
         <param name="Вес" unit="кг">230</param>
       </offer>
-      <offer id="PDSIN02260">
-        <vendorCode>PDSIN02260</vendorCode>
-        <name>PD-SIN-0,2-260</name>
-        <categoryId>41</categoryId>
-        <price>292203</price>
-        <vat>7</vat>
-        <step-quantity>1</step-quantity>
-        <preorder>1</preorder>
-        <brand>Prompower</brand>
-        <vendor>Prompower</vendor>
-        <picture>https://prompower.ru/products/prompower/PD-SIN-0_2-410_0001.webp</picture>
-        <description>PD-SIN-0,2-260, синус-фильтр, номинальное напряжение 500В, индуктивность 0,2 мГн, номинальный ток 260А,  емкость 47 мкФ, частота сети 50 Гц, частота ШИМ 3…8 кГц, степень защиты IP00, кабельная линия до 2000 м</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
-        <param name="Вес" unit="кг">145</param>
-      </offer>
       <offer id="PDSIN0185480">
         <vendorCode>PDSIN0185480</vendorCode>
         <name>PD-SIN-0,185-480</name>
         <categoryId>41</categoryId>
-        <price>509281</price>
+        <price>509280</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -69577,7 +68977,7 @@
         <vendorCode>PDSIN017510</vendorCode>
         <name>PD-SIN-0,17-510</name>
         <categoryId>41</categoryId>
-        <price>513269</price>
+        <price>513261</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -69588,26 +68988,11 @@
         <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
         <param name="Вес" unit="кг">340</param>
       </offer>
-      <offer id="PDSIN014660">
-        <vendorCode>PDSIN014660</vendorCode>
-        <name>PD-SIN-0,14-660</name>
-        <categoryId>41</categoryId>
-        <price>665851</price>
-        <vat>7</vat>
-        <step-quantity>1</step-quantity>
-        <preorder>1</preorder>
-        <brand>Prompower</brand>
-        <vendor>Prompower</vendor>
-        <picture>https://prompower.ru/products/prompower/PD-SIN-0_2-410_0001.webp</picture>
-        <description>PD-SIN-0,14-660, синус-фильтр, номинальное напряжение 400В, индуктивность 0,14 мГн, номинальный ток 660А,  емкость 141 мкФ, частота сети 50 Гц, частота ШИМ 3…8 кГц, степень защиты IP00, кабельная линия до 2000 м</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
-        <param name="Вес" unit="кг">360</param>
-      </offer>
       <offer id="PDSIN014610">
         <vendorCode>PDSIN014610</vendorCode>
         <name>PD-SIN-0,14-610</name>
         <categoryId>41</categoryId>
-        <price>593327</price>
+        <price>593320</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -69618,26 +69003,11 @@
         <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
         <param name="Вес" unit="кг">352</param>
       </offer>
-      <offer id="PDSIN013410">
-        <vendorCode>PDSIN013410</vendorCode>
-        <name>PD-SIN-0,13-410</name>
-        <categoryId>41</categoryId>
-        <price>462950</price>
-        <vat>7</vat>
-        <step-quantity>1</step-quantity>
-        <preorder>1</preorder>
-        <brand>Prompower</brand>
-        <vendor>Prompower</vendor>
-        <picture>https://prompower.ru/products/prompower/PD-SIN-0_2-410_0001.webp</picture>
-        <description>PD-SIN-0,13-410, синус-фильтр, номинальное напряжение 400В, индуктивность 0,13 мГн, номинальный ток 410А,  емкость 66 мкФ, частота сети 50 Гц, частота ШИМ 3…8 кГц, степень защиты IP00, кабельная линия до 2000 м</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
-        <param name="Вес" unit="кг">210</param>
-      </offer>
       <offer id="PDSIN009960">
         <vendorCode>PDSIN009960</vendorCode>
         <name>PD-SIN-0,09-960</name>
         <categoryId>41</categoryId>
-        <price>812488</price>
+        <price>812485</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -69652,7 +69022,7 @@
         <vendorCode>PDSIN1635</vendorCode>
         <name>PD-SIN-16-3,5</name>
         <categoryId>41</categoryId>
-        <price>38532</price>
+        <price>32104</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -69667,7 +69037,7 @@
         <vendorCode>PDSIN8465</vendorCode>
         <name>PD-SIN-8,4-6,5</name>
         <categoryId>41</categoryId>
-        <price>39927</price>
+        <price>33827</price>
         <vat>7</vat>
         <step-quantity>1</step-quantity>
         <preorder>1</preorder>
@@ -75893,7 +75263,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/P2S-100_S1_15-11A_0001.webp</picture>
         <description>Устройство плавного пуска PROMPOWER P2S-100-4-7T5-B-A, номинальное напряжение 400 В, мощность 7,5 кВт, номинальный ток 15 А, напряжение управления 100...240  В АС, встроенный байпас (обводной контактор), степень защиты IP20</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">37</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">35</warehouse>
         <param name="Вес" unit="кг">1.4</param>
       </offer>
       <offer id="P2S10047T5BB">
@@ -75953,7 +75323,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/P2S-100_S1_15-11A_0001.webp</picture>
         <description>Устройство плавного пуска PROMPOWER P2S-100-4-11-B-A, номинальное напряжение 400 В, мощность 11 кВт, номинальный ток 22 А, напряжение управления 100...240  В АС, встроенный байпас (обводной контактор), степень защиты IP20</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">72</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">71</warehouse>
         <param name="Вес" unit="кг">1.4</param>
       </offer>
       <offer id="P2S100411BB">
@@ -76148,7 +75518,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/P2S-300_90-200-0001.webp</picture>
         <description>Устройство плавного пуска PROMPOWER P2S-300-4-110-B, номинальное напряжение 380 В, мощность 110 кВт, номинальный ток 230 А, встроенный байпас (обводной контактор), встроенный Modbus RTU (RS485), встроенная LCD панель управления, степень защиты IP20</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">1</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
         <param name="Вес" unit="кг">19.2</param>
       </offer>
       <offer id="P2S3004185B">
@@ -87297,7 +86667,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/castiron_foot_0000.webp</picture>
         <description>Двигатель PROMPOWER 1LE9022-1AB42-1AA4. 2,2 кВт, 1500 об/мин, 100L, лапы (B3), 220/380В. Корпус Чугун. Типоразмер 100</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">36</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">33</warehouse>
       </offer>
       <offer id="1LE90221AB421FA4">
         <vendorCode>1LE90221AB421FA4</vendorCode>
@@ -88252,7 +87622,7 @@
         <brand>Unimat</brand>
         <vendor>Unimat</vendor>
         <description>UN 972-0BA12-0XA0 соединитель для подключения к PROFIBUS, до 12 мбит/с, отвод кабеля под углом 90 градусов, 15.8 X 54 X 34 MM, с встроенным терминальным резистором, с функциями разделения, без гнезда для подключения программатора</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">25</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">35</warehouse>
         <param name="Вес" unit="кг">0.05</param>
       </offer>
       <offer id="UN8402AH100AA0">
@@ -88985,7 +88355,7 @@
         <brand>Unimat</brand>
         <vendor>Unimat</vendor>
         <description>UN 307-1EA01-0AA0 модуль питания PS307 Power Supply for CPU, 5A</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">31</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
         <param name="Вес" unit="кг">0.6</param>
       </offer>
       <offer id="UN3071KA010AA0">
@@ -89125,7 +88495,7 @@
         <brand>Unimat</brand>
         <vendor>Unimat</vendor>
         <description>UN 331-7KF02-0AB0 модуль аналогового ввода SM331 8AI,current/voltage/RTD/TC</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">92</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">77</warehouse>
         <param name="Вес" unit="кг">0.305</param>
       </offer>
       <offer id="UN3317PF010AB0">
@@ -89139,7 +88509,7 @@
         <brand>Unimat</brand>
         <vendor>Unimat</vendor>
         <description>UN 331-7PF01-0AB0 модуль термосопротивлений SM331 8RTD,</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">66</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">56</warehouse>
         <param name="Вес" unit="кг">0.3</param>
       </offer>
       <offer id="UN3317PF110AB0">
@@ -89676,7 +89046,7 @@
         <brand>Unimat</brand>
         <vendor>Unimat</vendor>
         <description>UN 288-2DE16-0AA0 модуль ввода дискретных сигналов EM DE16 16DI 24VDC</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">17</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">7</warehouse>
       </offer>
       <offer id="UN2882DR080AA0">
         <vendorCode>UN2882DR080AA0</vendorCode>
@@ -90221,7 +89591,7 @@
         <brand>Unimat</brand>
         <vendor>Unimat</vendor>
         <description>UH 410-4EU01-0AA0 панель оператора HMI 400 10" w/ethernet</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">9</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">10</warehouse>
         <param name="Вес" unit="кг">1</param>
       </offer>
       <offer id="UH5071AU010AA0">
@@ -90407,7 +89777,7 @@
         <brand>Unimat</brand>
         <vendor>Unimat</vendor>
         <description>UA 407W-WA-30RAM-S Панельный контроллер Combo 7" HMI w/ SR30XPE smart plc</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">15</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">10</warehouse>
       </offer>
       <offer id="UA407WWA20RAMS">
         <vendorCode>UA407WWA20RAMS</vendorCode>
