@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<yml_catalog date="2026-12-11 01:07">
+<yml_catalog date="2026-12-12 01:10">
   <shop>
     <name>Prompower</name>
     <company>Мотрум</company>
@@ -3409,7 +3409,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/ESM1-63_1_0000.webp</picture>
         <description>Автоматический выключатель ESM2-63/C6/1 (6kA), 6A, характеристика C, количество Полюсов: 1P</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">347</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">344</warehouse>
         <param name="Вес" unit="кг">0.116</param>
       </offer>
       <offer id="ESM263C62">
@@ -4174,7 +4174,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/ESM1-63_3_0000.webp</picture>
         <description>Автоматический выключатель ESM2-63/C10/3 (6kA), 10A, характеристика C, количество полюсов: 3P</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">33</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">32</warehouse>
         <param name="Вес" unit="кг">0.348</param>
       </offer>
       <offer id="ESM263C102">
@@ -4189,7 +4189,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/ESM1-63_2_0000.webp</picture>
         <description>Автоматический выключатель ESM2-63/C10/2 (6kA), 10A, характеристика C, количество полюсов: 2P</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">50</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">49</warehouse>
         <param name="Вес" unit="кг">0.232</param>
       </offer>
       <offer id="ESM263C101">
@@ -4264,7 +4264,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/ESM1-63_3_0000.webp</picture>
         <description>Автоматический выключатель ESM2-63/B6/3 (6kA), 6A, характеристика B, количество полюсов: 3P</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">42</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">40</warehouse>
         <param name="Вес" unit="кг">0.348</param>
       </offer>
       <offer id="ESM263B62">
@@ -7216,7 +7216,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/LM-AA0000.webp</picture>
         <description>Модуль защиты для реле LM-AA; диод (+A2); напряжение 6..220В DC</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">684</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">645</warehouse>
         <param name="Вес" unit="кг">0.01</param>
       </offer>
       <offer id="LMDI">
@@ -7372,7 +7372,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/cp-se-bm.webp</picture>
         <description>CP-SE-BM-05(PS) Кабель энкодера 5 метров.</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">2</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">5</warehouse>
       </offer>
       <offer id="CPSEBM03PS">
         <vendorCode>CPSEBM03PS</vendorCode>
@@ -8268,7 +8268,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/cmb-xl.webp</picture>
         <description>CMB-XL20A-05(PS) Кабель силовой для серводвигателей с тормозом. 5 метров.</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">8</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">10</warehouse>
       </offer>
       <offer id="CMBXL20A03PS">
         <vendorCode>CMBXL20A03PS</vendorCode>
@@ -8366,7 +8366,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/cmb-l15.webp</picture>
         <description>CMB-L15T-10(PS) Кабель силовой для серводвигателей с тормозом. 10 метров.</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">1</warehouse>
       </offer>
       <offer id="CMBL15T05PS">
         <vendorCode>CMBL15T05PS</vendorCode>
@@ -8520,7 +8520,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/cmb-e.webp</picture>
         <description>CMB-E05A-10(PS) Кабель силовой для серводвигателей с тормозом. 10 метров.</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">20</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">25</warehouse>
       </offer>
       <offer id="CMBE05A05PS">
         <vendorCode>CMBE05A05PS</vendorCode>
@@ -8534,7 +8534,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/cmb-e.webp</picture>
         <description>CMB-E05A-05(PS) Кабель силовой для серводвигателей с тормозом. 5 метров.</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">18</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">21</warehouse>
       </offer>
       <offer id="CMBE05A03PS">
         <vendorCode>CMBE05A03PS</vendorCode>
@@ -8646,7 +8646,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/cp-sl-b.webp</picture>
         <description>CP-SL-B-05(PS) Кабель энкодера 5 метров.</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">22</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">24</warehouse>
       </offer>
       <offer id="CPSLB10PS">
         <vendorCode>CPSLB10PS</vendorCode>
@@ -8814,7 +8814,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/cp-se-m.webp</picture>
         <description>CP-SE-M-10(PS) Кабель энкодера 10 метров.</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">21</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">26</warehouse>
       </offer>
       <offer id="CPSEM20PS">
         <vendorCode>CPSEM20PS</vendorCode>
@@ -8898,7 +8898,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/ce0ba63d-cc0d-46dd-9de6-f2cee0a0e413.webp</picture>
         <description>CP-SC-B-10(PS) Кабель энкодера 10 метров.</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">9</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">10</warehouse>
       </offer>
       <offer id="CPSPM03PS">
         <vendorCode>CPSPM03PS</vendorCode>
@@ -9413,7 +9413,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/MDR-60-24_0000.webp</picture>
         <description>Импульсный источник питания PROMPOWER MDR-60-24 в пластиковом корпусе, напряжение на выходе 24 В постоянного тока, номинальный ток 2.5 А, номинальная мощность 60 Вт. Входное напряжение 85-264 В переменного тока (120-370 В постоянного тока)</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">1050</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">1047</warehouse>
         <param name="Вес" unit="кг">0.33</param>
       </offer>
       <offer id="MDR10024">
@@ -9593,7 +9593,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/NDR-120-24_0000.webp</picture>
         <description>Импульсный источник питания PROMPOWER NDR-120-24 в металлическом корпусе, напряжение на выходе 24 В постоянного тока, номинальный ток 5 А, номинальная мощность 120 Вт. Входное напряжение 85-264 В переменного тока (120-370 В постоянного тока)</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">1058</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">1057</warehouse>
         <param name="Вес" unit="кг">0.6</param>
       </offer>
       <offer id="NDR48012">
@@ -18014,7 +18014,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/KJ208-D02-D345_0000.webp</picture>
         <description>Индуктивный датчик KJ208-D02PB-D345-TA, нержавеющая сталь, заподлицо, диаметр М8, расстояние срабатывания 2 мм, PNP-НЗ, 3х проводное подключение, кабель 2м</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">151</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">145</warehouse>
       </offer>
       <offer id="KJ208D02PBDS845LY">
         <vendorCode>KJ208D02PBDS845LY</vendorCode>
@@ -18112,7 +18112,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/KT112-D08-D350_0000.webp</picture>
         <description>Индуктивный датчик KT112-D08PA-D350-TA, никелированная латунь, незаподлицо, диаметр М12, расстояние срабатывания 8 мм, PNP-НО, 3х проводное подключение, кабель 2м</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">61</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">56</warehouse>
       </offer>
       <offer id="KT112D08PADS1250TA">
         <vendorCode>KT112D08PADS1250TA</vendorCode>
@@ -18308,7 +18308,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/KJ112-DS1250-_0000.webp</picture>
         <description>Индуктивный датчик KJ112-D04PA-DS1250-TA, никелированная латунь, заподлицо, диаметр М12, расстояние срабатывания 4 мм, PNP-НО, 3х проводное подключение, разъем М12</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">380</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">379</warehouse>
       </offer>
       <offer id="KT208D04NBD345LY">
         <vendorCode>KT208D04NBD345LY</vendorCode>
@@ -18420,7 +18420,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/KJ118-D08-DS1248_0000.webp</picture>
         <description>Индуктивный датчик KJ118-D08NA-DS1248-LY, никелированная латунь, заподлицо, диаметр М18, расстояние срабатывания 8 мм, NPN-НО, 3х проводное подключение, разъём M12</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">84</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">83</warehouse>
       </offer>
       <offer id="KJ118D08NBD355LY">
         <vendorCode>KJ118D08NBD355LY</vendorCode>
@@ -18434,7 +18434,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/KJ118-D08-D355_0000.webp</picture>
         <description>Индуктивный датчик KJ118-D08NB-D355-LY, никелированная латунь, заподлицо, диаметр М18, расстояние срабатывания 8 мм, NPN-НЗ, 3х проводное подключение, кабель 2 метра</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">136</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">135</warehouse>
       </offer>
       <offer id="KJ118D08NBDS1248LY">
         <vendorCode>KJ118D08NBDS1248LY</vendorCode>
@@ -18448,7 +18448,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/KJ118-D08-DS1248_0000.webp</picture>
         <description>Индуктивный датчик KJ118-D08NB-DS1248-LY, никелированная латунь, заподлицо, диаметр М18, расстояние срабатывания 8 мм, NPN-НЗ, 3х проводное подключение, разъём M12</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">127</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">126</warehouse>
       </offer>
       <offer id="KJ118D08PADS1248TA">
         <vendorCode>KJ118D08PADS1248TA</vendorCode>
@@ -18616,7 +18616,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/KJ130-D16-DS1248_0000.webp</picture>
         <description>Индуктивный датчик KJ130-D16PA-DS1248-LY, никелированная латунь, заподлицо, диаметр М30, расстояние срабатывания 16 мм, PNP-НО, 3х проводное подключение, разъём M12</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">61</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">54</warehouse>
       </offer>
       <offer id="KJ130D16PBDS1248LY">
         <vendorCode>KJ130D16PBDS1248LY</vendorCode>
@@ -18630,7 +18630,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/KJ130-D16-DS1248_0000.webp</picture>
         <description>Индуктивный датчик KJ130-D16PB-DS1248-LY, никелированная латунь, заподлицо, диаметр М30, расстояние срабатывания 16 мм, PNP-НЗ, 3х проводное подключение, разъём M12</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">112</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">105</warehouse>
       </offer>
       <offer id="KJ208D02NAD345LY">
         <vendorCode>KJ208D02NAD345LY</vendorCode>
@@ -18813,7 +18813,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/KJ118-D08-DS1248_0000.webp</picture>
         <description>Индуктивный датчик KJ118-D08PB-DS1248-TA, никелированная латунь, заподлицо, диаметр М18, расстояние срабатывания 8 мм, PNP-НЗ, 3х проводное подключение, разъём M12</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">107</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">99</warehouse>
         <param name="Вес" unit="кг">0.1</param>
       </offer>
       <offer id="KJ208D02PAD345TA">
@@ -18898,7 +18898,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/KJT-J12S4-LY_0000.webp</picture>
         <description>KJT-J12S4-LY - Кабель с разъёмом 2 метра. Разъём M12 прямой. 4-pin</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">1231</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">1230</warehouse>
       </offer>
       <offer id="KJTJ12S45MTA">
         <vendorCode>KJTJ12S45MTA</vendorCode>
@@ -18912,7 +18912,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/KJT-J12S4-LY_0000.webp</picture>
         <description>KJT-J12S4-5M-TA - Кабель с разъёмом 5 метров. Разъём M12 прямой. 4-pin</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">98</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">90</warehouse>
       </offer>
       <offer id="KJTJ12S420MTA">
         <vendorCode>KJTJ12S420MTA</vendorCode>
@@ -18968,7 +18968,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/KJT-J12A4-LY_0000.webp</picture>
         <description>KJT-J12A4-5M-TA - Кабель с разъёмом 5 метров. Разъём M12 угловой. 4-pin</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">12</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">5</warehouse>
       </offer>
       <offer id="KJTJ12A420MTA">
         <vendorCode>KJTJ12A420MTA</vendorCode>
@@ -22761,7 +22761,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/157F-2Z-C5_20220926_V0_0001.webp</picture>
         <description>Колодка PROMPOWER PP2RF-08-SL для реле PG2R2-S (двухполюсное), пружинные клеммы.</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">2759</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">2720</warehouse>
         <param name="Вес" unit="кг">0.03</param>
       </offer>
       <offer id="PPYF14ESNB">
@@ -23136,7 +23136,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/JLP1-D09_0000.webp</picture>
         <description>Контактор переменного тока JLP1-D12-10-BD (DC24), номинальный ток 12A, 3 полюса, дополнительный контакт 1НО, напряжение катушки 24VDC</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">72</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">71</warehouse>
         <param name="Вес" unit="кг">0.57</param>
       </offer>
       <offer id="JLP1D1201BDDC24">
@@ -23466,7 +23466,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PLC1D18_0000.webp</picture>
         <description>Контактор серии Pulse, Номинальный ток 18A, 3 полюса, дополнительные контакты 1НО+1НЗ, напряжение катушки 220VAC</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">107</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">106</warehouse>
         <param name="Вес" unit="кг">0.33</param>
       </offer>
       <offer id="PLC1D25BD">
@@ -23646,7 +23646,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PMY4-AC24_0001.webp</picture>
         <description>Электромеханическое реле PMY4N AC24, четырехполюсное, номинальный ток 5А, управление 24VAC</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">286</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">281</warehouse>
         <param name="Вес" unit="кг">0.035</param>
       </offer>
       <offer id="PMY4NDC12">
@@ -23736,7 +23736,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PMY4-DC24_0001.webp</picture>
         <description>Электромеханическое реле PMY4N DC24, четырехполюсное, номинальный ток 5А, управление 24VDC</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">2434</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">2423</warehouse>
         <param name="Вес" unit="кг">0.035</param>
       </offer>
       <offer id="JLC1K1210AC220">
@@ -23811,7 +23811,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PLP1K1201BD_0000.webp</picture>
         <description>Миниконтактор серии Pulse, Номинальный ток 12A, 3 полюса, дополнительный контакт 1НЗ, напряжение катушки 24VDC</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">60</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">41</warehouse>
         <param name="Вес" unit="кг">0.225</param>
       </offer>
       <offer id="PLP1K1210BD">
@@ -24388,7 +24388,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PMP-01-E16X.webp</picture>
         <description>Модуль расширения для PMP301 и PMP-SEC. 16 входов(NPN). Питание 24VDC.</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">8</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">6</warehouse>
       </offer>
       <offer id="PMP01E16YR">
         <vendorCode>PMP01E16YR</vendorCode>
@@ -24402,7 +24402,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PMP-01-E16YR.webp</picture>
         <description>Модуль расширения для PMP301 и PMP-SEC. 16 выходов(реле). Не требует питания</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">2</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
       </offer>
       <offer id="PMP01E16YT">
         <vendorCode>PMP01E16YT</vendorCode>
@@ -24514,7 +24514,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PMP-01-E1WT-D.webp</picture>
         <description>Модуль расширения для PMP301 и PMP-SEC. Весовой модуль. 4 канала 23 бит АЦП. Питание 24VDC</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">2</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">1</warehouse>
       </offer>
       <offer id="PMP01E8PX8YR">
         <vendorCode>PMP01E8PX8YR</vendorCode>
@@ -43419,7 +43419,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/pd310io1.webp</picture>
         <description>PD310IO1 Модуль расширения входов/выходов (4xDI (NPN/PNP), 1xDO (NPN), 2xRLO, 1xTh (KTY84, PT100, PT1000), 1xAO (0...10V, 0/4...20mA)</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">73</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">72</warehouse>
         <param name="Вес" unit="кг">0.2</param>
       </offer>
       <offer id="PD310EN1">
@@ -43448,7 +43448,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/pd310ec1.webp</picture>
         <description>PD310EC1 Модуль EtherCAT</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">132</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">123</warehouse>
       </offer>
       <offer id="PD310DP1">
         <vendorCode>PD310DP1</vendorCode>
@@ -43649,7 +43649,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/FE6370_3D0000.webp</picture>
         <description>Панель оператора PROMPOWER PH7-070S-FE. Диагональ 7". Экран TFT разрешение 1024*600. Встроенный Ethernet. Сетевые подключения Ethernet, COM1:RS232/RS422/RS485, COM2:RS485, COM3:RS232.</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">258</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">261</warehouse>
       </offer>
       <offer id="PH4043SF">
         <vendorCode>PH4043SF</vendorCode>
@@ -43761,7 +43761,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PH1-043S-F_0001.webp</picture>
         <description>Панель оператора PROMPOWER PH1-043S-F. Диагональ 4,3". Экран TFT разрешение 480*272. Сетевые подключения RS232,RS422/RS485. Среда разработки PROMPOWER HMI Studio</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">30</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">32</warehouse>
         <param name="Вес" unit="кг">1.4</param>
       </offer>
       <offer id="PH1070SF">
@@ -56914,7 +56914,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PD150-A4004B-0001.webp</picture>
         <description>Преобразователь частоты PROMPOWER PD150-A4004B, номинальная мощность 0,4/0,75 кВт, напряжение питания 380 B, 3ф, номинальный ток 1,5/2,5 А, степень защиты IP20, встроенный ЭМС фильтр, встроенный тормозной модуль (прерыватель), встроенная панель управления, встроенный протокол Modbus RTU (RS485), 4 дискретных входа, 1 дискретный выход, 1 аналоговый вход (0-10 В, 0/4-20 мА), 1 аналоговый выход (0-10 В, 0/4-20 мА), 1 релейный выход, дискретные входы NPN/PNP</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">31</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">28</warehouse>
         <param name="Вес" unit="кг">0.54</param>
       </offer>
       <offer id="PD150A4007B">
@@ -56944,7 +56944,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PD150-A4015B-0001.webp</picture>
         <description>Преобразователь частоты PROMPOWER PD150-A4015B, номинальная мощность 1,5/2,2 кВт, напряжение питания 380 B, 3ф, номинальный ток 4/6 А, степень защиты IP20, встроенный ЭМС фильтр, встроенный тормозной модуль (прерыватель), встроенная панель управления, встроенный протокол Modbus RTU (RS485), 4 дискретных входа, 1 дискретный выход, 1 аналоговый вход (0-10 В, 0/4-20 мА), 1 аналоговый выход (0-10 В, 0/4-20 мА), 1 релейный выход, дискретные входы NPN/PNP</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">1</warehouse>
         <param name="Вес" unit="кг">0.75</param>
       </offer>
       <offer id="PD150A4022B">
@@ -56989,7 +56989,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PD150-A4055B-0001.webp</picture>
         <description>Преобразователь частоты PROMPOWER PD150-A4055B, номинальная мощность 5,5/7,5 кВт, напряжение питания 380 B, 3ф, номинальный ток 13/17 А, степень защиты IP20, встроенный ЭМС фильтр, встроенный тормозной модуль (прерыватель), встроенная панель управления, встроенный протокол Modbus RTU (RS485), 4 дискретных входа, 1 дискретный выход, 1 аналоговый вход (0-10 В, 0/4-20 мА), 1 аналоговый выход (0-10 В, 0/4-20 мА), 1 релейный выход, дискретные входы NPN/PNP</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">63</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">62</warehouse>
         <param name="Вес" unit="кг">1.47</param>
       </offer>
       <offer id="PD150A4075B">
@@ -57214,7 +57214,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/pd210-4t-4-5_5-0000.webp</picture>
         <description>Преобразователь частоты PROMPOWER PD210-A4040B, номинальная мощность 4/5,5 кВт, напряжение питания 380 В, 3 фазы, номинальный ток 9,5/13 А, степень защиты IP20, встроенный ЭМС фильтр, встроенный тормозной модуль (прерыватель), встроенная панель управления, встроенный протокол Modbus RTU (RS485), 4 дискретных входа, 1 дискретный выход, 1 аналоговый вход (0-10 В, 0/4-20 мА), 1 аналоговый выход (0-10 В, 0/4-20 мА), 2 релейных выхода, дискретные входы NPN/PNP</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">119</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">129</warehouse>
         <param name="Вес" unit="кг">1.4</param>
       </offer>
       <offer id="PD210A4055B">
@@ -57229,7 +57229,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/pd210-4t-4-5_5-0000.webp</picture>
         <description>Преобразователь частоты PROMPOWER PD210-A4055B, номинальная мощность 5,5/7,5 кВт, напряжение питания 380 В, 3 фазы, номинальный ток 13/17 А, степень защиты IP20, встроенный ЭМС фильтр, встроенный тормозной модуль (прерыватель), встроенная панель управления, встроенный протокол Modbus RTU (RS485), 4 дискретных входа, 1 дискретный выход, 1 аналоговый вход (0-10 В, 0/4-20 мА), 1 аналоговый выход (0-10 В, 0/4-20 мА), 2 релейных выхода, дискретные входы NPN/PNP</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">18</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">19</warehouse>
         <param name="Вес" unit="кг">1.4</param>
       </offer>
       <offer id="PD210A4075B">
@@ -57274,7 +57274,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PD310-5_5-11KW_0001.webp</picture>
         <description>Преобразователь частоты PROMPOWER PD310-A4075B, номинальная мощность 7,5/11 кВт, напряжение питания 380 В, 3 фазы, номинальный ток 17/25 А, степень защиты IP20, встроенный ЭМС фильтр, встроенный тормозной модуль (прерыватель), встроенная панель управления, встроенный протокол Modbus RTU (RS485), 5 дискретных входов, 1 дискретный выход, 2 аналоговых входа (0-10 В, 0/4-20 мА), 1 аналоговый выход (0-10 В, 0/4-20 мА), 1 релейный выход, дискретные входы NPN/PNP</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">39</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">38</warehouse>
         <param name="Вес" unit="кг">2.3</param>
       </offer>
       <offer id="PD310A4100K">
@@ -58819,7 +58819,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/0._PMP301.webp</picture>
         <description>Контроллер PROMPOWER PMP301-24A8. Среда разработки Codesys. Питание 24VDC. 12 входов (универсальные входы)/12 выходов(NPN). Встроенные порты Ethernet/EtherCAT. Управление по шине EtherCAT до 8 устройств. Импульсное управление до 4 устройств.</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">179</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">180</warehouse>
       </offer>
       <offer id="SKU.80">
         <vendorCode>SKU.80</vendorCode>
@@ -59226,7 +59226,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/P0000.webp</picture>
         <description>Промышленный коммутатор PROMPOWER PPS-1G0612, 6 портов, 4*10/100/1000M RJ45 портов с поддержкой POE (30 Вт на порт) + 2*10/100/1000M uplink, напряжение питания: DC12-48V</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">211</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">210</warehouse>
         <param name="Вес" unit="кг">0.8</param>
       </offer>
       <offer id="PPS1G18230">
@@ -59863,7 +59863,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PG2R2-S-DC24_0000.webp</picture>
         <description>Электромеханическое реле PG2R2-S DC24, двухполюсное, номинальный ток 7А, управление 24VDC</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">3281</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">3242</warehouse>
         <param name="Вес" unit="кг">0.02</param>
       </offer>
       <offer id="PG2R2SDC12">
@@ -59908,7 +59908,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PG2R1-S-DC24_0000.webp</picture>
         <description>Электромеханическое реле PG2R1-S DC24, однополюсное, номинальный ток 12А, управление 24VDC</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">2943</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">2923</warehouse>
         <param name="Вес" unit="кг">0.02</param>
       </offer>
       <offer id="PG2R1SAC24">
@@ -59983,7 +59983,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PG2RV-SR700_DC24_0000.webp</picture>
         <description>Ультратонкое реле PG2RV-SR700 DC24, винтовые клеммы, номинальный ток 6А, управление 24VDC</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">7858</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">7838</warehouse>
         <param name="Вес" unit="кг">0.05</param>
       </offer>
       <offer id="PG2RVSR700DC12">
@@ -60013,7 +60013,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PG2RV-SR700_AC230_V0_0000.webp</picture>
         <description>Ультратонкое реле PG2RV-SR700 AC230, винтовые клеммы, номинальный ток 6А, управление 220VAC</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">9214</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">9213</warehouse>
         <param name="Вес" unit="кг">0.05</param>
       </offer>
       <offer id="PG2RVSR500AC230">
@@ -65127,7 +65127,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PSM6G-130CM25B2-41P_0000.webp</picture>
         <description>Серводвигатель PSM6H-130CM15BZ2-41P8, с тормозом, номинальная мощность 1,8 кВт, номинальный момент 11,5 Н*м, номинальное напряжение 400 В, номинальная скорость 1500 об/мин, абсолютный энкодер, многооборотный, 17 бит.</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">1</warehouse>
         <param name="Вес" unit="кг">11.3</param>
       </offer>
       <offer id="PSM6H130CS15B221P8">
@@ -65412,7 +65412,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PSM6H-60CS30B3-20P2_0000.webp</picture>
         <description>Серводвигатель PSM6S-60CS30BZ3-20P4, с тормозом, номинальная мощность 0,4 кВт, номинальный момент 1,27 Н*м, номинальное напряжение 200 В, номинальная скорость 3000 об/мин, абсолютный энкодер, однооборотный, 17 бит.</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">5</warehouse>
         <param name="Вес" unit="кг">1.45</param>
       </offer>
       <offer id="PSM6S80CM30B320P7">
@@ -65531,7 +65531,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PSM6S-100CS30B2-21P5_STEP0000.webp</picture>
         <description>Серводвигатель PSM6H-180CM15BZ2-43P0, с тормозом, номинальная мощность 3,0 кВт, номинальный момент 19 Н*м, номинальное напряжение 400 В, номинальная скорость 1500 об/мин, абсолютный энкодер, многооборотный, 17 бит.</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">13</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">15</warehouse>
       </offer>
       <offer id="PSM6S60CM30B320P4">
         <vendorCode>PSM6S60CM30B320P4</vendorCode>
@@ -65589,7 +65589,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PSM6S-80CS30B3-20P7_STEP0000.webp</picture>
         <description>Серводвигатель PSM6S-80CM30BZ3-20P7, с тормозом, номинальная мощность 0,75 кВт, номинальный момент 2,39 Н*м, номинальное напряжение 200 В, номинальная скорость 3000 об/мин, абсолютный энкодер, многооборотный, 17 бит.</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">6</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">9</warehouse>
         <param name="Вес" unit="кг">2.905</param>
       </offer>
       <offer id="PSM6H180CM15BZ245P5">
@@ -66622,7 +66622,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PSD5C1-20P1_20P2_20P4-PTA_0000.webp</picture>
         <description>PSD5C1-20P4-PTA Сервопривод серии PSD5. 400 Вт, 1х200В, управление по шине EtherCat</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">6</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">11</warehouse>
         <param name="Вес" unit="кг">1.1</param>
       </offer>
       <offer id="PSD5C120P7PTA">
@@ -66637,7 +66637,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PSD5C1-20P7-PTA-0000.webp</picture>
         <description>PSD5C1-20P7-PTA Сервопривод серии PSD5. 750 Вт, 1х200В, управление по шине EtherCat</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">24</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">27</warehouse>
         <param name="Вес" unit="кг">1.6</param>
       </offer>
       <offer id="PSD5C121P0PTA">
@@ -66757,7 +66757,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PSD5C1-21P5_22P3_22P6_42P3_43P0-PTA_0000.webp</picture>
         <description>PSD5C1-42P3-PTA Сервопривод серии PSD5. 2,3 кВт, 3х400В, управление по шине EtherCat</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">13</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">14</warehouse>
         <param name="Вес" unit="кг">2.2</param>
       </offer>
       <offer id="PSD5C143P0PTA">
@@ -66772,7 +66772,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PSD5C1-21P5_22P3_22P6_42P3_43P0-PTA_0000.webp</picture>
         <description>PSD5C1-43P0-PTA Сервопривод серии PSD5. 3,0 кВт, 3х400В, управление по шине EtherCat</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">8</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">10</warehouse>
         <param name="Вес" unit="кг">2.2</param>
       </offer>
       <offer id="PSD5C145P5PTA">
@@ -75128,7 +75128,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/P2S-100_S3_30-75A_0001.webp</picture>
         <description>Устройство плавного пуска PROMPOWER P2S-100-4-37-B-A, номинальное напряжение 400 В, мощность 37 кВт, номинальный ток 75 А, напряжение управления 100...240  В АС, встроенный байпас (обводной контактор), степень защиты IP20</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">16</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">14</warehouse>
         <param name="Вес" unit="кг">2.4</param>
       </offer>
       <offer id="P2S100437BB">
@@ -89404,7 +89404,7 @@
         <brand>Unimat</brand>
         <vendor>Unimat</vendor>
         <description>UN 223-1BL32-0XB0 Модуль цифровых входов-выходов SM1223 16DI 24VDC/16DO 24VDC (необходимо, чтобы версия прошивки контроллера была не ниже 4.0)</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">99</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">98</warehouse>
         <param name="Вес" unit="кг">0.31</param>
       </offer>
       <offer id="UN2231PH320XB0">
