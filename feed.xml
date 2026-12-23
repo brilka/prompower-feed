@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<yml_catalog date="2026-12-22 15:34">
+<yml_catalog date="2026-12-23 15:30">
   <shop>
     <name>Prompower</name>
     <company>Мотрум</company>
@@ -3244,7 +3244,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/ESM1-63_3_0000.webp</picture>
         <description>Автоматический выключатель ESM2-63/C32/3 (6kA), 32A, характеристика C, количество полюсов: 3P</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">698</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">697</warehouse>
         <param name="Вес" unit="кг">0.348</param>
       </offer>
       <offer id="ESM263C33">
@@ -7316,7 +7316,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/cp-se-m.webp</picture>
         <description>CP-SE-M-03(PS) Кабель энкодера 3 метра.</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">19</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">18</warehouse>
       </offer>
       <offer id="CPSEBM25PS">
         <vendorCode>CPSEBM25PS</vendorCode>
@@ -8198,7 +8198,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/cmb-l15.webp</picture>
         <description>CMB-L15B-10(PS) Кабель силовой для серводвигателей с тормозом. 10 метров.</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">10</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">7</warehouse>
       </offer>
       <offer id="CMBXL2503PS">
         <vendorCode>CMBXL2503PS</vendorCode>
@@ -8548,7 +8548,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/cmb-e.webp</picture>
         <description>CMB-E05A-03(PS) Кабель силовой для серводвигателей с тормозом. 3 метра.</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">23</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">22</warehouse>
       </offer>
       <offer id="CMBE03A16PS">
         <vendorCode>CMBE03A16PS</vendorCode>
@@ -8898,7 +8898,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/ce0ba63d-cc0d-46dd-9de6-f2cee0a0e413.webp</picture>
         <description>CP-SC-B-10(PS) Кабель энкодера 10 метров.</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">10</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">7</warehouse>
       </offer>
       <offer id="CPSPM03PS">
         <vendorCode>CPSPM03PS</vendorCode>
@@ -9293,7 +9293,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/HDR-100-12_0000.webp</picture>
         <description>Импульсный источник питания PROMPOWER HDR-100-12 в пластиковом корпусе, напряжение на выходе 12 B постоянного тока, номинальный ток 7.1 А, номинальная мощность 85.2 Вт. Входное напряжение 85-264 В переменного тока (120-370 В постоянного тока)</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">71</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">70</warehouse>
         <param name="Вес" unit="кг">0.27</param>
       </offer>
       <offer id="HDR10024">
@@ -9338,7 +9338,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/HDR-15-24_0000.webp</picture>
         <description>Импульсный источник питания PROMPOWER HDR-15-24 в пластиковом корпусе, напряжение на выходе 24 B постоянного тока, номинальный ток 0.63 А, номинальная мощность 15.2 Вт. Входное напряжение 85-264 В переменного тока (120-370 В постоянного тока)</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">1</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
         <param name="Вес" unit="кг">0.07</param>
       </offer>
       <offer id="HDR155">
@@ -9593,7 +9593,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/NDR-120-24_0000.webp</picture>
         <description>Импульсный источник питания PROMPOWER NDR-120-24 в металлическом корпусе, напряжение на выходе 24 В постоянного тока, номинальный ток 5 А, номинальная мощность 120 Вт. Входное напряжение 85-264 В переменного тока (120-370 В постоянного тока)</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">866</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">863</warehouse>
         <param name="Вес" unit="кг">0.6</param>
       </offer>
       <offer id="NDR48012">
@@ -9758,7 +9758,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/NDR-240-24_0000.webp</picture>
         <description>Импульсный источник питания PROMPOWER NDR-240-24 в металлическом корпусе, напряжение на выходе 24 В постоянного тока, номинальный ток 10 А, номинальная мощность 240 Вт. Входное напряжение 85-264 В переменного тока (120-370 В постоянного тока)</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">338</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">333</warehouse>
         <param name="Вес" unit="кг">1</param>
       </offer>
       <offer id="NDR24048">
@@ -18112,7 +18112,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/KT112-D08-D350_0000.webp</picture>
         <description>Индуктивный датчик KT112-D08PA-D350-TA, никелированная латунь, незаподлицо, диаметр М12, расстояние срабатывания 8 мм, PNP-НО, 3х проводное подключение, кабель 2м</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">56</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">51</warehouse>
       </offer>
       <offer id="KT112D08PADS1250TA">
         <vendorCode>KT112D08PADS1250TA</vendorCode>
@@ -18224,7 +18224,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/KT208-D04-D345_0000.webp</picture>
         <description>Индуктивный датчик KT208-D04PA-D345-TA, никелированная латунь, незаподлицо, диаметр М8, расстояние срабатывания 4 мм, PNP-НО, 3х проводное подключение, кабель 2м</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">257</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">251</warehouse>
       </offer>
       <offer id="KT208D04NBDS845LY">
         <vendorCode>KT208D04NBDS845LY</vendorCode>
@@ -18308,7 +18308,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/KJ112-DS1250-_0000.webp</picture>
         <description>Индуктивный датчик KJ112-D04PA-DS1250-TA, никелированная латунь, заподлицо, диаметр М12, расстояние срабатывания 4 мм, PNP-НО, 3х проводное подключение, разъем М12</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">804</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">802</warehouse>
       </offer>
       <offer id="KT208D04NBD345LY">
         <vendorCode>KT208D04NBD345LY</vendorCode>
@@ -18714,7 +18714,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/KT112-D08-D350_0000.webp</picture>
         <description>Индуктивный датчик KT112-D08PB-D350-LY, никелированная латунь, незаподлицо, диаметр М12, расстояние срабатывания 8 мм, PNP-НЗ, 3х проводное подключение, кабель 2 метра</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">64</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">55</warehouse>
       </offer>
       <offer id="KT112D08NAD350LY">
         <vendorCode>KT112D08NAD350LY</vendorCode>
@@ -18912,7 +18912,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/KJT-J12S4-LY_0000.webp</picture>
         <description>KJT-J12S4-5M-TA - Кабель с разъёмом 5 метров. Разъём M12 прямой. 4-pin</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">223</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">221</warehouse>
       </offer>
       <offer id="KJTJ12S420MTA">
         <vendorCode>KJTJ12S420MTA</vendorCode>
@@ -18954,7 +18954,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/KJT-J12A4-LY_0000.webp</picture>
         <description>KJT-J12A4-TA - Кабель с разъёмом 2 метра. Разъём M12 угловой. 4-pin</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">755</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">734</warehouse>
       </offer>
       <offer id="KJTJ12A45MTA">
         <vendorCode>KJTJ12A45MTA</vendorCode>
@@ -19075,7 +19075,7 @@
         <brand>Prompower</brand>
         <vendor>Prompower</vendor>
         <description>JAM-C10-L7(PS) Комплект разъёмов для самостоятельного изготовления силового кабеля (серводвигатель с тормозом ) и кабеля энкодера.</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">15</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">12</warehouse>
       </offer>
       <offer id="JAML15XL4PS">
         <vendorCode>JAML15XL4PS</vendorCode>
@@ -22671,7 +22671,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/157F-2Z-C3_20220926_V0_0001.webp</picture>
         <description>Колодка PROMPOWER PP2RF-08-S для реле PG2R2-S (двухполюсное), винтовые клеммы</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">3</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">1</warehouse>
         <param name="Вес" unit="кг">0.03</param>
       </offer>
       <offer id="PPYF08SL">
@@ -22761,7 +22761,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/157F-2Z-C5_20220926_V0_0001.webp</picture>
         <description>Колодка PROMPOWER PP2RF-08-SL для реле PG2R2-S (двухполюсное), пружинные клеммы.</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">2710</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">2700</warehouse>
         <param name="Вес" unit="кг">0.03</param>
       </offer>
       <offer id="PPYF14ESNB">
@@ -22791,7 +22791,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PP2RF-05-SL_0000.webp</picture>
         <description>Колодка PROMPOWER PP2RF-05-SL для реле PG2R1-S (однополюсное), пружинные клеммы</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">2831</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">2481</warehouse>
         <param name="Вес" unit="кг">0.03</param>
       </offer>
       <offer id="JLC1D2510F5AC110">
@@ -23106,7 +23106,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/JLP1-D18_0000.webp</picture>
         <description>Контактор переменного тока JLP1-D18-10-BD (DC24), номинальный ток 18A, 3 полюса, дополнительный контакт 1НО, напряжение катушки 24VDC</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">157</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">156</warehouse>
         <param name="Вес" unit="кг">0.584</param>
       </offer>
       <offer id="JLP1D1801BDDC24">
@@ -23466,7 +23466,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PLC1D18_0000.webp</picture>
         <description>Контактор серии Pulse, Номинальный ток 18A, 3 полюса, дополнительные контакты 1НО+1НЗ, напряжение катушки 220VAC</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">99</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">97</warehouse>
         <param name="Вес" unit="кг">0.33</param>
       </offer>
       <offer id="PLC1D25BD">
@@ -24429,7 +24429,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PMP-01-E4AD.webp</picture>
         <description>Модуль расширения для PMP301 и PMP-SEC. 4 аналоговых входа (14 бит). Входное напряжение: 0-5В/0-10В/-5-+5В/-10 - +10В; Входной ток: 0-20mA/4-20mA/-20 - +20mA. Питание 24VDC</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">1</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
       </offer>
       <offer id="PMP01E4AD2DA">
         <vendorCode>PMP01E4AD2DA</vendorCode>
@@ -24443,7 +24443,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PMP-01-E4AD2DA.webp</picture>
         <description>Модуль расширения для PMP301 и PMP-SEC, 4 канала аналогового ввода аналоговых сигналов (0~10V, 0~5V, -5~+5V, -10~+10V, 0~20mA, 4~20mA, -20~+20mA), АЦП 14 бит, 2 канала аналогового вывода токовых сигналов (0~10V, 0~5V, -5~+5V, -10~+10V, 0~20mA, 4~20mA), АЦП 12 бит</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">13</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">11</warehouse>
       </offer>
       <offer id="PMP01E16PX">
         <vendorCode>PMP01E16PX</vendorCode>
@@ -24485,7 +24485,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PMP-01-E4TC-P.webp</picture>
         <description>Модуль расширения для PMP301 и PMP-SEC. 4 входа термопары K/E/S/N/B/T/J/R (встроенный ПИД-регулятор). Питание 24VDC.</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">9</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">1</warehouse>
       </offer>
       <offer id="PMP01E4WTD">
         <vendorCode>PMP01E4WTD</vendorCode>
@@ -24513,7 +24513,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PMP-01-E8X8YR.webp</picture>
         <description>Модуль расширения для PMP301 и PMP-SEC. 8 входов(PNP)/8 выходов(реле). Питание 24VDC.</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">18</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">14</warehouse>
       </offer>
       <offer id="PMP01E8PX8YT">
         <vendorCode>PMP01E8PX8YT</vendorCode>
@@ -32482,7 +32482,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/alum_foot_0000.webp</picture>
         <description>Асинхронный двигатель PROMPOWER 1LE9303-1BB23-3AA4, номинальная мощность 4 кВт, номинальная частота вращения двигателя 1500 об/мин, габарит 112М, лапы IM B3, номинальное напряжение 380/660 В</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">5</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">3</warehouse>
       </offer>
       <offer id="1LE93031BB233AB4">
         <vendorCode>1LE93031BB233AB4</vendorCode>
@@ -43560,7 +43560,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/pd310can1.webp</picture>
         <description>PD310CAN1 Модуль CANOpen</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">12</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">112</warehouse>
       </offer>
       <offer id="Keyboardbracket">
         <vendorCode>Keyboardbracket</vendorCode>
@@ -43574,7 +43574,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/Keyboardbracket_00000.webp</picture>
         <description>Монтажная рамка для выносной кнопочной панели PD150, PD210, PD310</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">197</warehouse>
         <param name="Вес" unit="кг">0.05</param>
       </offer>
       <offer id="DRMK2">
@@ -43674,7 +43674,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PD310PG1HTL_0000.webp</picture>
         <description>PD310PG1-HTL Модуль энкодера 24 В HTL</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">17</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">117</warehouse>
       </offer>
       <offer id="PD310KEY7">
         <vendorCode>PD310KEY7</vendorCode>
@@ -43732,7 +43732,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/FE6370_3D0000.webp</picture>
         <description>Панель оператора PROMPOWER PH7-070S-FE. Диагональ 7". Экран TFT разрешение 1024*600. Встроенный Ethernet. Сетевые подключения Ethernet, COM1:RS232/RS422/RS485, COM2:RS485, COM3:RS232.</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">258</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">256</warehouse>
       </offer>
       <offer id="PH4043SF">
         <vendorCode>PH4043SF</vendorCode>
@@ -56922,7 +56922,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PD150-AB004B-0001.webp</picture>
         <description>Преобразователь частоты PROMPOWER PD150-AB004B, номинальная мощность 0,4 кВт, напряжение питания 220 B, 1ф, номинальный ток 2,3 А, степень защиты IP20, встроенный ЭМС фильтр, встроенный тормозной модуль (прерыватель), встроенная панель управления, встроенный протокол Modbus RTU (RS485), 4 дискретных входа, 1 дискретный выход, 1 аналоговый вход (0-10 В, 0/4-20 мА), 1 аналоговый выход (0-10 В, 0/4-20 мА), 1 релейный выход, дискретные входы NPN/PNP</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">67</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">55</warehouse>
         <param name="Вес" unit="кг">0.54</param>
       </offer>
       <offer id="PD150A4220B">
@@ -56952,7 +56952,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PD150-A4185B-0001.webp</picture>
         <description>Преобразователь частоты PROMPOWER PD150-A4185B, номинальная мощность 18,5/22 кВт, напряжение питания 380 B, 3ф, номинальный ток 38/45 А, степень защиты IP20, встроенный ЭМС фильтр, встроенный тормозной модуль (прерыватель), встроенная панель управления, встроенный протокол Modbus RTU (RS485), 4 дискретных входа, 1 дискретный выход, 1 аналоговый вход (0-10 В, 0/4-20 мА), 1 аналоговый выход (0-10 В, 0/4-20 мА), 1 релейный выход, дискретные входы NPN/PNP</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">31</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">25</warehouse>
         <param name="Вес" unit="кг">5.29</param>
       </offer>
       <offer id="PD150A4150B">
@@ -56967,7 +56967,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PD150-A4150B-0001.webp</picture>
         <description>Преобразователь частоты PROMPOWER PD150-A4150B, номинальная мощность 15/18,5 кВт, напряжение питания 380 B, 3ф, номинальный ток 32/38 А, степень защиты IP20, встроенный ЭМС фильтр, встроенный тормозной модуль (прерыватель), встроенная панель управления, встроенный протокол Modbus RTU (RS485), 4 дискретных входа, 1 дискретный выход, 1 аналоговый вход (0-10 В, 0/4-20 мА), 1 аналоговый выход (0-10 В, 0/4-20 мА), 1 релейный выход, дискретные входы NPN/PNP</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">21</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">7</warehouse>
         <param name="Вес" unit="кг">2.88</param>
       </offer>
       <offer id="PD150A4110B">
@@ -56982,7 +56982,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PD150-A4110B-0001.webp</picture>
         <description>Преобразователь частоты PROMPOWER PD150-A4110B, номинальная мощность 11/15 кВт, напряжение питания 380 B, 3ф, номинальный ток 25/32 А, степень защиты IP20, встроенный ЭМС фильтр, встроенный тормозной модуль (прерыватель), встроенная панель управления, встроенный протокол Modbus RTU (RS485), 4 дискретных входа, 1 дискретный выход, 1 аналоговый вход (0-10 В, 0/4-20 мА), 1 аналоговый выход (0-10 В, 0/4-20 мА), 1 релейный выход, дискретные входы NPN/PNP</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">30</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">28</warehouse>
         <param name="Вес" unit="кг">2.88</param>
       </offer>
       <offer id="PD150A4004B">
@@ -57027,7 +57027,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PD150-A4015B-0001.webp</picture>
         <description>Преобразователь частоты PROMPOWER PD150-A4015B, номинальная мощность 1,5/2,2 кВт, напряжение питания 380 B, 3ф, номинальный ток 4/6 А, степень защиты IP20, встроенный ЭМС фильтр, встроенный тормозной модуль (прерыватель), встроенная панель управления, встроенный протокол Modbus RTU (RS485), 4 дискретных входа, 1 дискретный выход, 1 аналоговый вход (0-10 В, 0/4-20 мА), 1 аналоговый выход (0-10 В, 0/4-20 мА), 1 релейный выход, дискретные входы NPN/PNP</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">3</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">1</warehouse>
         <param name="Вес" unit="кг">0.75</param>
       </offer>
       <offer id="PD150A4022B">
@@ -57057,7 +57057,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PD150-A4040B-0001.webp</picture>
         <description>Преобразователь частоты PROMPOWER PD150-A4040B, номинальная мощность 4/5,5 кВт, напряжение питания 380 B, 3ф, номинальный ток 10/13 А, степень защиты IP20, встроенный ЭМС фильтр, встроенный тормозной модуль (прерыватель), встроенная панель управления, встроенный протокол Modbus RTU (RS485), 4 дискретных входа, 1 дискретный выход, 1 аналоговый вход (0-10 В, 0/4-20 мА), 1 аналоговый выход (0-10 В, 0/4-20 мА), 1 релейный выход, дискретные входы NPN/PNP</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">26</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">10</warehouse>
         <param name="Вес" unit="кг">0.93</param>
       </offer>
       <offer id="PD150A4055B">
@@ -57072,7 +57072,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PD150-A4055B-0001.webp</picture>
         <description>Преобразователь частоты PROMPOWER PD150-A4055B, номинальная мощность 5,5/7,5 кВт, напряжение питания 380 B, 3ф, номинальный ток 13/17 А, степень защиты IP20, встроенный ЭМС фильтр, встроенный тормозной модуль (прерыватель), встроенная панель управления, встроенный протокол Modbus RTU (RS485), 4 дискретных входа, 1 дискретный выход, 1 аналоговый вход (0-10 В, 0/4-20 мА), 1 аналоговый выход (0-10 В, 0/4-20 мА), 1 релейный выход, дискретные входы NPN/PNP</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">61</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">57</warehouse>
         <param name="Вес" unit="кг">1.47</param>
       </offer>
       <offer id="PD150A4075B">
@@ -57087,7 +57087,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PD150-A4075B-0001.webp</picture>
         <description>Преобразователь частоты PROMPOWER PD150-A4075B, номинальная мощность 7,5/11 кВт, напряжение питания 380 B, 3ф, номинальный ток 17/25 А, степень защиты IP20, встроенный ЭМС фильтр, встроенный тормозной модуль (прерыватель), встроенная панель управления, встроенный протокол Modbus RTU (RS485), 4 дискретных входа, 1 дискретный выход, 1 аналоговый вход (0-10 В, 0/4-20 мА), 1 аналоговый выход (0-10 В, 0/4-20 мА), 1 релейный выход, дискретные входы NPN/PNP</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">22</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">20</warehouse>
         <param name="Вес" unit="кг">1.47</param>
       </offer>
       <offer id="PD150AB022B">
@@ -57327,7 +57327,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PD210-5_5-11k-0000.webp</picture>
         <description>Преобразователь частоты PROMPOWER PD210-A4075B, номинальная мощность 7,5/11 кВт, напряжение питания 380 В, 3 фазы, номинальный ток 17/25 А, степень защиты IP20, встроенный ЭМС фильтр, встроенный тормозной модуль (прерыватель), встроенная панель управления, встроенный протокол Modbus RTU (RS485), 4 дискретных входа, 1 дискретный выход, 1 аналоговый вход (0-10 В, 0/4-20 мА), 1 аналоговый выход (0-10 В, 0/4-20 мА), 2 релейных выхода, дискретные входы NPN/PNP</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">27</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">26</warehouse>
         <param name="Вес" unit="кг">2.6</param>
       </offer>
       <offer id="PD210A4110B">
@@ -57477,7 +57477,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PD310-15-22KW_0001.webp</picture>
         <description>Преобразователь частоты PROMPOWER PD310-A4150B, номинальная мощность 15/18,5  кВт, напряжение питания 380 В, 3 фазы, номинальный ток 32/37  А, степень защиты IP20, встроенный ЭМС фильтр, встроенный тормозной модуль (прерыватель), встроенная панель управления, встроенный протокол Modbus RTU (RS485), 5 дискретных входов, 1 дискретный выход, 2 аналоговых входа (0-10 В, 0/4-20 мА), 1 аналоговый выход (0-10 В, 0/4-20 мА), 1 релейный выход, дискретные входы NPN/PNP</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">12</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">10</warehouse>
         <param name="Вес" unit="кг">5.5</param>
       </offer>
       <offer id="PD310A416K">
@@ -57507,7 +57507,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PD310-15-22KW_0001.webp</picture>
         <description>Преобразователь частоты PROMPOWER PD310-A4185B, номинальная мощность 18,5/22  кВт, напряжение питания 380 В, 3 фазы, номинальный ток 37/45  А, степень защиты IP20, встроенный ЭМС фильтр, встроенный тормозной модуль (прерыватель), встроенная панель управления, встроенный протокол Modbus RTU (RS485), 5 дискретных входов, 1 дискретный выход, 2 аналоговых входа (0-10 В, 0/4-20 мА), 1 аналоговый выход (0-10 В, 0/4-20 мА), 1 релейный выход, дискретные входы NPN/PNP</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">10</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">8</warehouse>
         <param name="Вес" unit="кг">5.5</param>
       </offer>
       <offer id="PD310A418K">
@@ -57612,7 +57612,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PD310-30-37KW_0001.webp</picture>
         <description>Преобразователь частоты PROMPOWER PD310-A4300, номинальная мощность 30/37  кВт, напряжение питания 380 В, 3 фазы, номинальный ток 60/75  А, степень защиты IP20, встроенный ЭМС фильтр, встроенная панель управления, встроенный протокол Modbus RTU (RS485), 5 дискретных входов, 1 дискретный выход, 2 аналоговых входа (0-10 В, 0/4-20 мА), 1 аналоговый выход (0-10 В, 0/4-20 мА), 1 релейный выход, дискретные входы NPN/PNP</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">25</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">4</warehouse>
         <param name="Вес" unit="кг">13.3</param>
       </offer>
       <offer id="PD310A4300B">
@@ -57702,7 +57702,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PD310-30-37KW_0001.webp</picture>
         <description>Преобразователь частоты PROMPOWER PD310-A4370, номинальная мощность 37/45  кВт, напряжение питания 380 В, 3 фазы, номинальный ток 75/91  А, степень защиты IP20, встроенный ЭМС фильтр, встроенная панель управления, встроенный протокол Modbus RTU (RS485), 5 дискретных входов, 1 дискретный выход, 2 аналоговых входа (0-10 В, 0/4-20 мА), 1 аналоговый выход (0-10 В, 0/4-20 мА), 1 релейный выход, дискретные входы NPN/PNP</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">23</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">18</warehouse>
         <param name="Вес" unit="кг">13.3</param>
       </offer>
       <offer id="PD310A4370B">
@@ -58572,7 +58572,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PD310-0_75-3_7KW_0001.webp</picture>
         <description>Преобразователь частоты PROMPOWER PD310-A4015B, номинальная мощность 1,5/2,2 кВт, напряжение питания 380 В, 3 фазы, номинальный ток 3,8/5,1 А, степень защиты IP20, встроенный ЭМС фильтр, встроенный тормозной модуль (прерыватель), встроенная панель управления, встроенный протокол Modbus RTU (RS485), 5 дискретных входов, 1 дискретный выход, 2 аналоговых входа (0-10 В, 0/4-20 мА), 1 аналоговый выход (0-10 В, 0/4-20 мА), 1 релейный выход, дискретные входы NPN/PNP</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">76</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">75</warehouse>
         <param name="Вес" unit="кг">1.2</param>
       </offer>
       <offer id="PD310A4022B">
@@ -58902,7 +58902,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/0._PMP301.webp</picture>
         <description>Контроллер PROMPOWER PMP301-24A8. Среда разработки Codesys. Питание 24VDC. 12 входов (универсальные входы)/12 выходов(NPN). Встроенные порты Ethernet/EtherCAT. Управление по шине EtherCAT до 8 устройств. Импульсное управление до 4 устройств.</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">177</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">175</warehouse>
       </offer>
       <offer id="SKU.80">
         <vendorCode>SKU.80</vendorCode>
@@ -59309,7 +59309,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/P0000.webp</picture>
         <description>Промышленный коммутатор PROMPOWER PPS-1G0612, 6 портов, 4*10/100/1000M RJ45 портов с поддержкой POE (30 Вт на порт) + 2*10/100/1000M uplink, напряжение питания: DC12-48V</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">187</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">186</warehouse>
         <param name="Вес" unit="кг">0.8</param>
       </offer>
       <offer id="PPS1G18230">
@@ -59946,7 +59946,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PG2R2-S-DC24_0000.webp</picture>
         <description>Электромеханическое реле PG2R2-S DC24, двухполюсное, номинальный ток 7А, управление 24VDC</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">3160</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">3158</warehouse>
         <param name="Вес" unit="кг">0.02</param>
       </offer>
       <offer id="PG2R2SDC12">
@@ -65495,7 +65495,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PSM6H-60CS30B3-20P2_0000.webp</picture>
         <description>Серводвигатель PSM6S-60CS30BZ3-20P4, с тормозом, номинальная мощность 0,4 кВт, номинальный момент 1,27 Н*м, номинальное напряжение 200 В, номинальная скорость 3000 об/мин, абсолютный энкодер, однооборотный, 17 бит.</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">5</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">4</warehouse>
         <param name="Вес" unit="кг">1.45</param>
       </offer>
       <offer id="PSM6S80CM30B320P7">
@@ -65600,7 +65600,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PSM6S-100CS30B2-21P0_STEP0000.webp</picture>
         <description>Серводвигатель PSM6S-100CM30BZ2-21P0, с тормозом, номинальная мощность 1,0 кВт, номинальный момент 3,18 Н*м, номинальное напряжение 200 В, номинальная скорость 3000 об/мин, абсолютный энкодер, многооборотный, 17 бит.</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">15</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">12</warehouse>
       </offer>
       <offer id="PSM6H180CM15BZ243P0">
         <vendorCode>PSM6H180CM15BZ243P0</vendorCode>
@@ -67140,7 +67140,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PSD5L1-20P1_20P2_20P4-PTA_0000.webp</picture>
         <description>PSD5L1-20P4-PTA Сервопривод серии PSD5. 400 Вт, 1х200В, импульсное управление, Modbus RTU</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">2</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">1</warehouse>
         <param name="Вес" unit="кг">1.2</param>
       </offer>
       <offer id="PSD5L120P7PTA">
@@ -67170,7 +67170,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PSD5L1-21P0_41P0_41P5-PTA_0000.webp</picture>
         <description>PSD5L1-21P0-PTA Сервопривод серии PSD5. 1,0 кВт, 1х200В, импульсное управление, Modbus RTU</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">18</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">15</warehouse>
         <param name="Вес" unit="кг">1.6</param>
       </offer>
       <offer id="PSD5L121P5PTA">
@@ -74896,7 +74896,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/MCD4_4-30A_adapt0001.webp</picture>
         <description>Устройство плавного пуска PROMPOWER P2S-050-4-5T5-B, номинальное напряжение 400 B, мощность 5,5 кВт, номинальный ток 12 А, напряжение управления 24 В DC, встроенный байпасный контактор, степень защиты IP21</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">9</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">8</warehouse>
         <param name="Вес" unit="кг">1</param>
       </offer>
       <offer id="P2S05043T0A">
@@ -75975,7 +75975,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PK-LD15MN0000.webp</picture>
         <description>PK-LD15MN Фотоэлектрический датчик на пересечение луча (through-beam) NPN, расстояние срабатывания 15 м, кабель 2 м</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">227</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">224</warehouse>
         <param name="Вес" unit="кг">0.099</param>
       </offer>
       <offer id="PKLR300P">
@@ -75990,7 +75990,7 @@
         <vendor>Prompower</vendor>
         <picture>https://prompower.ru/products/prompower/PK-LR300P0000.webp</picture>
         <description>PK-LR300P Фотоэлектрический датчик на отражение от рефлектора (retro-reflective) PNP, расстояние срабатывания 3 м, кабель 2 м</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">280</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">278</warehouse>
         <param name="Вес" unit="кг">0.071</param>
       </offer>
       <offer id="PKLD15MP">
@@ -86005,6 +86005,1218 @@
         <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
         <param name="Вес" unit="кг">103.04</param>
       </offer>
+      <offer id="1LE93030EB421FB4">
+        <vendorCode>1LE93030EB421FB4</vendorCode>
+        <name>1LE9303-0EB42-1FB4</name>
+        <categoryId>31</categoryId>
+        <price>38228</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/alum_flange_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9303-0EB42-1FB4. 1,5 кВт, 1500 об/мин, 90L, фланец (B5), PTC (3), 220/380В. Корпус Алюминий. Типоразмер 090</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
+      </offer>
+      <offer id="1LE90221CC333AA4">
+        <vendorCode>1LE90221CC333AA4</vendorCode>
+        <name>1LE9022-1CC33-3AA4</name>
+        <categoryId>31</categoryId>
+        <price>92535</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/castiron_foot_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9022-1CC33-3AA4. 5,5 кВт, 1000 об/мин, 132M, лапы (B3), 380/660В. Корпус Чугун. Типоразмер 132</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">1</warehouse>
+      </offer>
+      <offer id="1LE93030EC021AA4">
+        <vendorCode>1LE93030EC021AA4</vendorCode>
+        <name>1LE9303-0EC02-1AA4</name>
+        <categoryId>31</categoryId>
+        <price>30743</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/alum_foot_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9303-0EC02-1AA4. 0,75 кВт, 1000 об/мин, 90S, лапы (B3), 220/380В. Корпус Алюминий. Типоразмер 090</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">2</warehouse>
+      </offer>
+      <offer id="1LE93030EC421FA4">
+        <vendorCode>1LE93030EC421FA4</vendorCode>
+        <name>1LE9303-0EC42-1FA4</name>
+        <categoryId>31</categoryId>
+        <price>33571</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/alum_flange_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9303-0EC42-1FA4. 1,1 кВт, 1000 об/мин, 90L, фланец (B5), 220/380В. Корпус Алюминий. Типоразмер 090</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
+      </offer>
+      <offer id="1LE93031AA421FB4">
+        <vendorCode>1LE93031AA421FB4</vendorCode>
+        <name>1LE9303-1AA42-1FB4</name>
+        <categoryId>31</categoryId>
+        <price>52116</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/alum_flange_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9303-1AA42-1FB4. 3 кВт, 3000  об/мин, 100L, фланец (B5), PTC, 220/380В. Корпус Алюминий. Типоразмер 100</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
+      </offer>
+      <offer id="1LE93031AB421FA4">
+        <vendorCode>1LE93031AB421FA4</vendorCode>
+        <name>1LE9303-1AB42-1FA4</name>
+        <categoryId>31</categoryId>
+        <price>43684</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/alum_flange_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9303-1AB42-1FA4. 2.2 кВт, 1500 об/мин, 100L, фланец IM B5, 220/380В. Корпус Алюминий. Типоразмер 100</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
+      </offer>
+      <offer id="1LE93031AB421FB4">
+        <vendorCode>1LE93031AB421FB4</vendorCode>
+        <name>1LE9303-1AB42-1FB4</name>
+        <categoryId>31</categoryId>
+        <price>48022</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/alum_flange_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9303-1AB42-1FB4. 2,2 кВт, 1500 об.,фланец, термистор.. Корпус Алюминий. Типоразмер 100</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
+      </offer>
+      <offer id="1LE93031AB521FB4">
+        <vendorCode>1LE93031AB521FB4</vendorCode>
+        <name>1LE9303-1AB52-1FB4</name>
+        <categoryId>31</categoryId>
+        <price>52568</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/alum_flange_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9303-1AB52-1FB4. 3 кВт, 1500 об/мин, 100L, фланец (B5), PTC, 220/380В. Корпус Алюминий. Типоразмер 100</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
+      </offer>
+      <offer id="1LE93031AC421AA4">
+        <vendorCode>1LE93031AC421AA4</vendorCode>
+        <name>1LE9303-1AC42-1AA4</name>
+        <categoryId>31</categoryId>
+        <price>44631</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/alum_foot_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9303-1AC42-1AA4. 1,5 кВт, 1000 об/мин, 100L, лапы (В3), 220/380В. Корпус Алюминий. Типоразмер 100</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">2</warehouse>
+      </offer>
+      <offer id="1LE93031BA233FB4">
+        <vendorCode>1LE93031BA233FB4</vendorCode>
+        <name>1LE9303-1BA23-3FB4</name>
+        <categoryId>31</categoryId>
+        <price>61873</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/alum_flange_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9303-1BA23-3FB4. 4 кВт, 3000 об., фланец, термистор.. Корпус Алюминий. Типоразмер 112</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
+        <param name="Вес" unit="кг">35</param>
+      </offer>
+      <offer id="1LE93031CA033AA4">
+        <vendorCode>1LE93031CA033AA4</vendorCode>
+        <name>1LE9303-1CA03-3AA4</name>
+        <categoryId>31</categoryId>
+        <price>77269</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/alum_foot_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9303-1CA03-3AA4. 5,5 кВт, 3000 об/мин, 132S, лапы (B3), 380/660В. Корпус Алюминий. Типоразмер 132</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">2</warehouse>
+      </offer>
+      <offer id="1LE93031CA033FB4">
+        <vendorCode>1LE93031CA033FB4</vendorCode>
+        <name>1LE9303-1CA03-3FB4</name>
+        <categoryId>31</categoryId>
+        <price>83151</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/alum_flange_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9303-1CA03-3FB4. 5,5 кВт, 3000 об.,фланец, термистор.. Корпус Алюминий. Типоразмер 132</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
+      </offer>
+      <offer id="1LE93031CA133AA4">
+        <vendorCode>1LE93031CA133AA4</vendorCode>
+        <name>1LE9303-1CA13-3AA4</name>
+        <categoryId>31</categoryId>
+        <price>84903</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/alum_foot_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9303-1CA13-3AA4. 7,5 кВт, 3000 об/мин, 132S, Лапы (B3), , 380/660В. Корпус Алюминий. Типоразмер 132</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">3</warehouse>
+        <param name="Вес" unit="кг">54.7</param>
+      </offer>
+      <offer id="1LE93031CA133FB4">
+        <vendorCode>1LE93031CA133FB4</vendorCode>
+        <name>1LE9303-1CA13-3FB4</name>
+        <categoryId>31</categoryId>
+        <price>90941</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/alum_flange_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9303-1CA13-3FB4. 7,5 кВт, 3000 об.,фланец, термистор.. Корпус Алюминий. Типоразмер 132</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
+      </offer>
+      <offer id="1LE93031CB033FB4">
+        <vendorCode>1LE93031CB033FB4</vendorCode>
+        <name>1LE9303-1CB03-3FB4</name>
+        <categoryId>31</categoryId>
+        <price>83889</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/alum_flange_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9303-1CB03-3FB4. 5,5 кВт, 1500 об.,фланец, термистор. Корпус Алюминий. Типоразмер 132</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
+      </offer>
+      <offer id="1LE93031CB233AA4">
+        <vendorCode>1LE93031CB233AA4</vendorCode>
+        <name>1LE9303-1CB23-3AA4</name>
+        <categoryId>31</categoryId>
+        <price>88453</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/alum_foot_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9303-1CB23-3AA4. 7,5 кВт, 1500 об/мин, 132M, лапы (B3), 380/660В. Корпус Алюминий. Типоразмер 132</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">2</warehouse>
+      </offer>
+      <offer id="1LE90031AB421AA4">
+        <vendorCode>1LE90031AB421AA4</vendorCode>
+        <name>1LE9003-1AB42-1AA4</name>
+        <categoryId>31</categoryId>
+        <price>42826</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/img/no-photo.png</picture>
+        <description>Двигатель PROMPOWER 1LE9003-1AB42-1AA4. 2,2 кВт, 1500 об/мин, 100L, лапы (B3), 220/380В. Корпус Чугун. Типоразмер 100</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
+      </offer>
+      <offer id="1LE93031CB233FB4">
+        <vendorCode>1LE93031CB233FB4</vendorCode>
+        <name>1LE9303-1CB23-3FB4</name>
+        <categoryId>31</categoryId>
+        <price>94560</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/alum_flange_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9303-1CB23-3FB4. 7,5 кВт, 1500 об.,фланец, термистор.. Корпус Алюминий. Типоразмер 132</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
+      </offer>
+      <offer id="1LE93031CC021AA4">
+        <vendorCode>1LE93031CC021AA4</vendorCode>
+        <name>1LE9303-1CC02-1AA4</name>
+        <categoryId>31</categoryId>
+        <price>77269</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/alum_foot_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9303-1CC02-1AA4. 3 кВт, 1000 об/мин, 132S, лапы (B3), 220/380В. Корпус Алюминий. Типоразмер 132</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">5</warehouse>
+      </offer>
+      <offer id="1LE93031DA233AA4">
+        <vendorCode>1LE93031DA233AA4</vendorCode>
+        <name>1LE9303-1DA23-3AA4</name>
+        <categoryId>31</categoryId>
+        <price>134415</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/alum_foot_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9303-1DA23-3AA4. 11 кВт, 3000 об/мин, 160M, лапы (B3), 380/660В. Корпус Алюминий. Типоразмер 160</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">1</warehouse>
+      </offer>
+      <offer id="1LE93031DA433AA4">
+        <vendorCode>1LE93031DA433AA4</vendorCode>
+        <name>1LE9303-1DA43-3AA4</name>
+        <categoryId>31</categoryId>
+        <price>162797</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/alum_foot_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9303-1DA43-3AA4. 18,5 кВт, 3000 об/мин, 160L, Лапы (B3), , 380/660В. Корпус Алюминий. Типоразмер 160</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">5</warehouse>
+      </offer>
+      <offer id="1LE93031DB233AA4">
+        <vendorCode>1LE93031DB233AA4</vendorCode>
+        <name>1LE9303-1DB23-3AA4</name>
+        <categoryId>31</categoryId>
+        <price>135669</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/alum_foot_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9303-1DB23-3AA4. 11 кВт, 1500 об/мин, 160M, лапы (B3), 220/380В. Корпус Алюминий. Типоразмер 160</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
+      </offer>
+      <offer id="1LE93031DB233FB4">
+        <vendorCode>1LE93031DB233FB4</vendorCode>
+        <name>1LE9303-1DB23-3FB4</name>
+        <categoryId>31</categoryId>
+        <price>142720</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/alum_flange_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9303-1DB23-3FB4. 11 кВт, 1500 об.,фланец, термистор.. Корпус Алюминий. Типоразмер 160</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
+      </offer>
+      <offer id="1LE93031DB433AA4">
+        <vendorCode>1LE93031DB433AA4</vendorCode>
+        <name>1LE9303-1DB43-3AA4</name>
+        <categoryId>31</categoryId>
+        <price>156937</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/alum_foot_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9303-1DB43-3AA4. 15 кВт, 1500 об/мин, 160L, лапы (B3), 380/660В. Корпус Алюминий. Типоразмер 160</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
+      </offer>
+      <offer id="1LE93031DC233AA4">
+        <vendorCode>1LE93031DC233AA4</vendorCode>
+        <name>1LE9303-1DC23-3AA4</name>
+        <categoryId>31</categoryId>
+        <price>134415</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/alum_foot_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9303-1DC23-3AA4. 7,5 кВт, 1000 об/мин, 160M, лапы (B3), 380/660В. Корпус Алюминий. Типоразмер 160</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">2</warehouse>
+      </offer>
+      <offer id="1LE90031AB421AB4">
+        <vendorCode>1LE90031AB421AB4</vendorCode>
+        <name>1LE9003-1AB42-1AB4</name>
+        <categoryId>31</categoryId>
+        <price>47164</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/img/no-photo.png</picture>
+        <description>Двигатель PROMPOWER 1LE9003-1AB42-1AB4. 2,2 кВт, 1500 об/мин, 100L, лапы (B3), РТС, 220/380В. Корпус Чугун. Типоразмер 100</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">1</warehouse>
+      </offer>
+      <offer id="1LE90031DA233AA4">
+        <vendorCode>1LE90031DA233AA4</vendorCode>
+        <name>1LE9003-1DA23-3AA4</name>
+        <categoryId>31</categoryId>
+        <price>134415</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/img/no-photo.png</picture>
+        <description>Двигатель PROMPOWER 1LE9003-1DA23-3AA4. 11 кВт, 3000 об/мин, 160M, лапы (B3), 380/660В. Корпус Чугун. Типоразмер 160</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">2</warehouse>
+      </offer>
+      <offer id="1LE90031DA333AA4">
+        <vendorCode>1LE90031DA333AA4</vendorCode>
+        <name>1LE9003-1DA33-3AA4</name>
+        <categoryId>31</categoryId>
+        <price>149809</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/img/no-photo.png</picture>
+        <description>Двигатель PROMPOWER 1LE9003-1DA33-3AA4. 15 кВт, 3000 об/мин, 160M, лапы (В3), 380/660В. Корпус Чугун. Типоразмер 160</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
+      </offer>
+      <offer id="1LE90031EA233AA4">
+        <vendorCode>1LE90031EA233AA4</vendorCode>
+        <name>1LE9003-1EA23-3AA4</name>
+        <categoryId>31</categoryId>
+        <price>203714</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/castiron_foot_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9003-1EA23-3AA4. 22 кВт, 3000 об/мин, 180M, лапы (B3), 380/660В. Корпус Чугун. Типоразмер 180</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
+        <param name="Вес" unit="кг">175</param>
+      </offer>
+      <offer id="1LE90031EB233AA4">
+        <vendorCode>1LE90031EB233AA4</vendorCode>
+        <name>1LE9003-1EB23-3AA4</name>
+        <categoryId>31</categoryId>
+        <price>196877</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/castiron_foot_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9003-1EB23-3AA4. 18,5 кВт, 1500 об/мин, 180M, лапы (B3), 380/660В. Корпус Чугун. Типоразмер 180</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
+      </offer>
+      <offer id="1LE90031EB433AA4">
+        <vendorCode>1LE90031EB433AA4</vendorCode>
+        <name>1LE9003-1EB43-3AA4</name>
+        <categoryId>31</categoryId>
+        <price>210231</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/castiron_foot_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9003-1EB43-3AA4. 22 кВт, 1500 об/мин, 180L, лапы (В3), 380/660В. Корпус Чугун. Типоразмер 180</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">2</warehouse>
+      </offer>
+      <offer id="1LE90031EC433AA4">
+        <vendorCode>1LE90031EC433AA4</vendorCode>
+        <name>1LE9003-1EC43-3AA4</name>
+        <categoryId>31</categoryId>
+        <price>208289</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/castiron_foot_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9003-1EC43-3AA4. 15 кВт, 1000 об/мин, 180L, лапы (В3), 380/660В. Корпус Чугун. Типоразмер 180</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">3</warehouse>
+      </offer>
+      <offer id="1LE90032AA433AA4">
+        <vendorCode>1LE90032AA433AA4</vendorCode>
+        <name>1LE9003-2AA43-3AA4</name>
+        <categoryId>31</categoryId>
+        <price>273078</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/castiron_foot_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9003-2AA43-3AA4. 30 кВт, 3000 об/мин, 200L, лапы (В3), 380/660В. Корпус Чугун. Типоразмер 200</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">1</warehouse>
+      </offer>
+      <offer id="1LE90032AA533AA4">
+        <vendorCode>1LE90032AA533AA4</vendorCode>
+        <name>1LE9003-2AA53-3AA4</name>
+        <categoryId>31</categoryId>
+        <price>288056</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/castiron_foot_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9003-2AA53-3AA4.  37 кВт, 3000 об/мин, 200L, лапы (В3), 380/660В. Корпус Чугун. Типоразмер 200</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
+      </offer>
+      <offer id="1LE90032BA233AA4">
+        <vendorCode>1LE90032BA233AA4</vendorCode>
+        <name>1LE9003-2BA23-3AA4</name>
+        <categoryId>31</categoryId>
+        <price>377858</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/castiron_foot_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9003-2BA23-3AA4. 45 кВт, 3000 об/мин, 225M, лапы (В3), 380/660В. Корпус Чугун. Типоразмер 225</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
+      </offer>
+      <offer id="1LE90032BB233AA4">
+        <vendorCode>1LE90032BB233AA4</vendorCode>
+        <name>1LE9003-2BB23-3AA4</name>
+        <categoryId>31</categoryId>
+        <price>364797</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/castiron_foot_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9003-2BB23-3AA4. 45 кВт, 1500 об/мин, 225M, лапы (B3), 380/660В. Корпус Чугун. Типоразмер 225</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
+      </offer>
+      <offer id="1LE90032BC233AA4">
+        <vendorCode>1LE90032BC233AA4</vendorCode>
+        <name>1LE9003-2BC23-3AA4</name>
+        <categoryId>31</categoryId>
+        <price>377464</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/castiron_foot_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9003-2BC23-3AA4. 30 кВт, 1000 об/мин, 225M, лапы (В3), 380/660В. Корпус Чугун. Типоразмер 225</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">7</warehouse>
+      </offer>
+      <offer id="1LE90032BC233AB4">
+        <vendorCode>1LE90032BC233AB4</vendorCode>
+        <name>1LE9003-2BC23-3AB4</name>
+        <categoryId>31</categoryId>
+        <price>381802</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/castiron_foot_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9003-2BC23-3AB4. 30 кВт, 1000 об/мин, 225M, лапы (В3), PTC, 380/660В. Корпус Чугун. Типоразмер 225</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">3</warehouse>
+      </offer>
+      <offer id="1LE90032CC233AA4">
+        <vendorCode>1LE90032CC233AA4</vendorCode>
+        <name>1LE9003-2CC23-3AA4</name>
+        <categoryId>31</categoryId>
+        <price>443602</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/castiron_foot_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9003-2CC23-3AA4. 37 кВт, 1000 об/мин, 250M, лапы (В3), 380/660В. Корпус Чугун. Типоразмер 250</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">2</warehouse>
+      </offer>
+      <offer id="1LE90032CC233AB4">
+        <vendorCode>1LE90032CC233AB4</vendorCode>
+        <name>1LE9003-2CC23-3AB4</name>
+        <categoryId>31</categoryId>
+        <price>447744</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/castiron_foot_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9003-2CC23-3AB4. 37 кВт, 1000 об/мин, 250M, лапы (В3), 380/660В. Корпус Чугун. Типоразмер 250</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">4</warehouse>
+      </offer>
+      <offer id="1LE90032DA233AA4">
+        <vendorCode>1LE90032DA233AA4</vendorCode>
+        <name>1LE9003-2DA23-3AA4</name>
+        <categoryId>31</categoryId>
+        <price>669254</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/castiron_foot_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9003-2DA23-3AA4. 90 кВт, 3000 об/мин, 280M, лапы (B3),, 380/660В. Корпус Чугун. Типоразмер 280</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">1</warehouse>
+      </offer>
+      <offer id="1LE90032DC033AB4">
+        <vendorCode>1LE90032DC033AB4</vendorCode>
+        <name>1LE9003-2DC03-3AB4</name>
+        <categoryId>31</categoryId>
+        <price>631704</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/castiron_foot_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9003-2DC03-3AB4. 45 кВт, 1000 об/мин, 280S, лапы (B3), PTC, 380/660В. Корпус Чугун. Типоразмер 280</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">4</warehouse>
+      </offer>
+      <offer id="1LE90032DC233AB4">
+        <vendorCode>1LE90032DC233AB4</vendorCode>
+        <name>1LE9003-2DC23-3AB4</name>
+        <categoryId>31</categoryId>
+        <price>631702</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/castiron_foot_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9003-2DC23-3AB4. 55 кВт, 1000 об/мин, 280S, лапы (B3), PTC, 380/660В. Корпус Чугун. Типоразмер 280</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">5</warehouse>
+      </offer>
+      <offer id="1LE90220DA321FA4">
+        <vendorCode>1LE90220DA321FA4</vendorCode>
+        <name>1LE9022-0DA32-1FA4</name>
+        <categoryId>31</categoryId>
+        <price>28272</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/castiron_flange_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9022-0DA32-1FA4. 1,1 кВт , 3000 об/мин , 80M , фланец (B5) , 220/380В. Корпус Чугун. Типоразмер 080</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">9</warehouse>
+      </offer>
+      <offer id="1LE90220DB221AA4">
+        <vendorCode>1LE90220DB221AA4</vendorCode>
+        <name>1LE9022-0DB22-1AA4</name>
+        <categoryId>31</categoryId>
+        <price>24752</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/castiron_foot_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9022-0DB22-1AA4. 0,55 кВт, 1500 об/мин, 80M, лапы (B3), 220/380В. Корпус Чугун. Типоразмер 080</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">25</warehouse>
+        <param name="Вес" unit="кг">13.5</param>
+      </offer>
+      <offer id="1LE90220DB221AB4">
+        <vendorCode>1LE90220DB221AB4</vendorCode>
+        <name>1LE9022-0DB22-1AB4</name>
+        <categoryId>31</categoryId>
+        <price>29087</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/castiron_foot_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9022-0DB22-1AB4. 0,55 кВт, 1500 об/мин, 80M, лапы (B3), PTC, 230/400В. Корпус Чугун. Типоразмер 080</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">1</warehouse>
+      </offer>
+      <offer id="1LE90220DB321AA4">
+        <vendorCode>1LE90220DB321AA4</vendorCode>
+        <name>1LE9022-0DB32-1AA4</name>
+        <categoryId>31</categoryId>
+        <price>26318</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/castiron_foot_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9022-0DB32-1AA4. 0,75 кВт, 1500 об/мин, 80M, лапы (B3), 220/380В. Корпус Чугун. Типоразмер 080</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">17</warehouse>
+      </offer>
+      <offer id="1LE90220EB021AA4">
+        <vendorCode>1LE90220EB021AA4</vendorCode>
+        <name>1LE9022-0EB02-1AA4</name>
+        <categoryId>31</categoryId>
+        <price>31607</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/castiron_foot_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9022-0EB02-1AA4. 1,1 кВт, 1500 об/мин, 90S, лапы (B3), 220/380В. Корпус Чугун. Типоразмер 090</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">26</warehouse>
+      </offer>
+      <offer id="1LE90220EC021AA4">
+        <vendorCode>1LE90220EC021AA4</vendorCode>
+        <name>1LE9022-0EC02-1AA4</name>
+        <categoryId>31</categoryId>
+        <price>30743</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/castiron_foot_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9022-0EC02-1AA4. 0,75 кВт, 1000 об/мин, 90S, лапы (B3), 220/380В. Корпус Чугун. Типоразмер 090</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">1</warehouse>
+        <param name="Вес" unit="кг">23</param>
+      </offer>
+      <offer id="1LE90220EC021FA4">
+        <vendorCode>1LE90220EC021FA4</vendorCode>
+        <name>1LE9022-0EC02-1FA4</name>
+        <categoryId>31</categoryId>
+        <price>31359</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/castiron_flange_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9022-0EC02-1FA4. 0,75 кВт, 1000 об/мин, 90S, фланец (B5), 220/380В. Корпус Чугун. Типоразмер 090</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">3</warehouse>
+      </offer>
+      <offer id="1LE90220EC421AA4">
+        <vendorCode>1LE90220EC421AA4</vendorCode>
+        <name>1LE9022-0EC42-1AA4</name>
+        <categoryId>31</categoryId>
+        <price>32914</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/castiron_foot_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9022-0EC42-1AA4. 1,1 кВт, 1000 об/мин, 90L, лапы (B3), 220/380В. Корпус Чугун. Типоразмер 090</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">3</warehouse>
+      </offer>
+      <offer id="1LE90221AA421FA4">
+        <vendorCode>1LE90221AA421FA4</vendorCode>
+        <name>1LE9022-1AA42-1FA4</name>
+        <categoryId>31</categoryId>
+        <price>47779</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/castiron_flange_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9022-1AA42-1FA4. 3 кВт, 3000 об/мин, 100L, фланец (B5), 220/380В. Корпус Чугун. Типоразмер 100</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">14</warehouse>
+      </offer>
+      <offer id="1LE90221AB421AA4">
+        <vendorCode>1LE90221AB421AA4</vendorCode>
+        <name>1LE9022-1AB42-1AA4</name>
+        <categoryId>31</categoryId>
+        <price>42826</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/castiron_foot_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9022-1AB42-1AA4. 2,2 кВт, 1500 об/мин, 100L, лапы (B3), 220/380В. Корпус Чугун. Типоразмер 100</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">33</warehouse>
+      </offer>
+      <offer id="1LE90221AB421FA4">
+        <vendorCode>1LE90221AB421FA4</vendorCode>
+        <name>1LE9022-1AB42-1FA4</name>
+        <categoryId>31</categoryId>
+        <price>43684</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/castiron_flange_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9022-1AB42-1FA4. 2,2 кВт, 1500 об/мин, 100L, фланец (B5), 220/380В. Корпус Чугун. Типоразмер 100</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">2</warehouse>
+      </offer>
+      <offer id="1LE90221AB521AA4">
+        <vendorCode>1LE90221AB521AA4</vendorCode>
+        <name>1LE9022-1AB52-1AA4</name>
+        <categoryId>31</categoryId>
+        <price>47285</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/castiron_foot_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9022-1AB52-1AA4. 3 кВт , 1500 об/мин , 100L , лапы (B3) , 220/380В. Корпус Чугун. Типоразмер 100</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">7</warehouse>
+      </offer>
+      <offer id="1LE90221AC421AA4">
+        <vendorCode>1LE90221AC421AA4</vendorCode>
+        <name>1LE9022-1AC42-1AA4</name>
+        <categoryId>31</categoryId>
+        <price>44631</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/castiron_foot_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9022-1AC42-1AA4. 1,5 кВт, 1000 об/мин, 100L, лапы (В3), 220/380В. Корпус Чугун. Типоразмер 100</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">5</warehouse>
+      </offer>
+      <offer id="1LE90221AC421FA4">
+        <vendorCode>1LE90221AC421FA4</vendorCode>
+        <name>1LE9022-1AC42-1FA4</name>
+        <categoryId>31</categoryId>
+        <price>45524</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/castiron_flange_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9022-1AC42-1FA4. 1,5 кВт, 1000 об/мин, 100L, фланец (B5), 220/380В. Корпус Чугун. Типоразмер 100</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">2</warehouse>
+      </offer>
+      <offer id="1LE90221BC221AA4">
+        <vendorCode>1LE90221BC221AA4</vendorCode>
+        <name>1LE9022-1BC22-1AA4</name>
+        <categoryId>31</categoryId>
+        <price>54835</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/castiron_foot_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9022-1BC22-1AA4. 2,2 кВт, 1000 об/мин, 112M, лапы (B3), 220/380В. Корпус Чугун. Типоразмер 112</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">11</warehouse>
+      </offer>
+      <offer id="1LE90221BC221FA4">
+        <vendorCode>1LE90221BC221FA4</vendorCode>
+        <name>1LE9022-1BC22-1FA4</name>
+        <categoryId>31</categoryId>
+        <price>55932</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/castiron_flange_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9022-1BC22-1FA4. 2,2 кВт, 1000 об/мин, 112M, фланец (B5), 220/380В. Корпус Чугун. Типоразмер 112</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">1</warehouse>
+      </offer>
+      <offer id="1LE90221CA033FA4">
+        <vendorCode>1LE90221CA033FA4</vendorCode>
+        <name>1LE9022-1CA03-3FA4</name>
+        <categoryId>31</categoryId>
+        <price>78815</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/castiron_flange_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9022-1CA03-3FA4. 5,5 кВт, 3000 об/мин, 132S, фланец (B5), 380/660В. Корпус Чугун. Типоразмер 132</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">7</warehouse>
+      </offer>
+      <offer id="1LE90221CC021AA4">
+        <vendorCode>1LE90221CC021AA4</vendorCode>
+        <name>1LE9022-1CC02-1AA4</name>
+        <categoryId>31</categoryId>
+        <price>77269</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/castiron_foot_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9022-1CC02-1AA4. 3 кВт, 1000 об/мин, 132S, лапы (B3), 220/380В. Корпус Чугун. Типоразмер 132</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">4</warehouse>
+      </offer>
+      <offer id="1LE90221CC021FA4">
+        <vendorCode>1LE90221CC021FA4</vendorCode>
+        <name>1LE9022-1CC02-1FA4</name>
+        <categoryId>31</categoryId>
+        <price>78815</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/castiron_flange_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9022-1CC02-1FA4.  3 кВт, 1000 об/мин, 132S, фланец (B5), 220/380В. Корпус Чугун. Типоразмер 132</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">2</warehouse>
+      </offer>
+      <offer id="1LE90221CC233AA4">
+        <vendorCode>1LE90221CC233AA4</vendorCode>
+        <name>1LE9022-1CC23-3AA4</name>
+        <categoryId>31</categoryId>
+        <price>84903</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/castiron_foot_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9022-1CC23-3AA4. 4 кВт, 1000 об/мин, 132M, лапы (B3), 380/660В. Корпус Чугун. Типоразмер 132</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">3</warehouse>
+      </offer>
+      <offer id="1LE90221DA333AA4">
+        <vendorCode>1LE90221DA333AA4</vendorCode>
+        <name>1LE9022-1DA33-3AA4</name>
+        <categoryId>31</categoryId>
+        <price>149809</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/castiron_foot_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9022-1DA33-3AA4. 15 кВт, 3000 об/мин, 160M, лапы (В3), 380/660В. Корпус Чугун. Типоразмер 160</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">1</warehouse>
+      </offer>
+      <offer id="1LE90221DC233FA4">
+        <vendorCode>1LE90221DC233FA4</vendorCode>
+        <name>1LE9022-1DC23-3FA4</name>
+        <categoryId>31</categoryId>
+        <price>137102</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/castiron_flange_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9022-1DC23-3FA4. 7,5 кВт, 1000 об/мин, 160M, фланец (B5), 380/660В. Корпус Чугун. Типоразмер 160</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">1</warehouse>
+      </offer>
+      <offer id="1LE90221EA233AA4">
+        <vendorCode>1LE90221EA233AA4</vendorCode>
+        <name>1LE9022-1EA23-3AA4</name>
+        <categoryId>31</categoryId>
+        <price>203714</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/castiron_foot_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9022-1EA23-3AA4. 22 кВт, 3000 об/мин, 180M, лапы (B3), 380/660В. Корпус Чугун. Типоразмер 180</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">14</warehouse>
+      </offer>
+      <offer id="1LE90221EB233AA4">
+        <vendorCode>1LE90221EB233AA4</vendorCode>
+        <name>1LE9022-1EB23-3AA4</name>
+        <categoryId>31</categoryId>
+        <price>196877</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/castiron_foot_0000.webp</picture>
+        <description>18,5 кВт, 1500 об/мин, 180M, лапы (B3), 380/660В</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
+      </offer>
+      <offer id="1LE90221EC433AA4">
+        <vendorCode>1LE90221EC433AA4</vendorCode>
+        <name>1LE9022-1EC43-3AA4</name>
+        <categoryId>31</categoryId>
+        <price>208289</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/castiron_foot_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9022-1EC43-3AA4. 15 кВт, 1000 об/мин, 180L, лапы (В3), 380/660В. Корпус Чугун. Типоразмер 180</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">2</warehouse>
+      </offer>
+      <offer id="1LE90222AA433AA4">
+        <vendorCode>1LE90222AA433AA4</vendorCode>
+        <name>1LE9022-2AA43-3AA4</name>
+        <categoryId>31</categoryId>
+        <price>273078</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/castiron_foot_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9022-2AA43-3AA4. 30 кВт, 3000 об/мин, 200L, лапы (В3), 380/660В. Корпус Чугун. Типоразмер 200</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">2</warehouse>
+      </offer>
+      <offer id="1LE93030DA221AA4">
+        <vendorCode>1LE93030DA221AA4</vendorCode>
+        <name>1LE9303-0DA22-1AA4</name>
+        <categoryId>31</categoryId>
+        <price>25065</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/alum_foot_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9303-0DA22-1AA4. 0,75 кВт, 3000 об/мин, 80M, лапы (B3), 220/380В. Корпус Алюминий. Типоразмер 080</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
+      </offer>
+      <offer id="1LE93030DA221FB4">
+        <vendorCode>1LE93030DA221FB4</vendorCode>
+        <name>1LE9303-0DA22-1FB4</name>
+        <categoryId>31</categoryId>
+        <price>29902</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/alum_flange_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9303-0DA22-1FB4. 0,75 кВт, 3000 об, фланец, термистор. Корпус Алюминий. Типоразмер 080</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
+      </offer>
+      <offer id="1LE93030DA321AA4">
+        <vendorCode>1LE93030DA321AA4</vendorCode>
+        <name>1LE9303-0DA32-1AA4</name>
+        <categoryId>31</categoryId>
+        <price>27718</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/alum_foot_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9303-0DA32-1AA4. 1,1 кВт, 3000 об/мин, 80M, лапы (B3), 220/380В. Корпус Алюминий. Типоразмер 080</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">36</warehouse>
+        <param name="Вес" unit="кг">21</param>
+      </offer>
+      <offer id="1LE93030DA321FB4">
+        <vendorCode>1LE93030DA321FB4</vendorCode>
+        <name>1LE9303-0DA32-1FB4</name>
+        <categoryId>31</categoryId>
+        <price>32611</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/alum_flange_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9303-0DA32-1FB4. 1,1 кВт, 3000 об.,фланец, термистор.. Корпус Алюминий. Типоразмер 080</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
+      </offer>
+      <offer id="1LE93030DB221AA4">
+        <vendorCode>1LE93030DB221AA4</vendorCode>
+        <name>1LE9303-0DB22-1AA4</name>
+        <categoryId>31</categoryId>
+        <price>24752</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/alum_foot_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9303-0DB22-1AA4. 0,55 кВт, 1500 об/мин, 80M, лапы (B3), 220/380В. Корпус Алюминий. Типоразмер 080</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">4</warehouse>
+        <param name="Вес" unit="кг">12.5</param>
+      </offer>
+      <offer id="1LE93030DB221FA4">
+        <vendorCode>1LE93030DB221FA4</vendorCode>
+        <name>1LE9303-0DB22-1FA4</name>
+        <categoryId>31</categoryId>
+        <price>25245</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/alum_flange_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9303-0DB22-1FA4. 0.55 кВт, 1500 об/мин, 80M, фланец IM B5, 220/380В. Корпус Алюминий. Типоразмер 080</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
+      </offer>
+      <offer id="1LE93030DB221FB4">
+        <vendorCode>1LE93030DB221FB4</vendorCode>
+        <name>1LE9303-0DB22-1FB4</name>
+        <categoryId>31</categoryId>
+        <price>29583</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/alum_flange_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9303-0DB22-1FB4. 0,55 кВт, 1500 об.,фланец, термистор.. Корпус Алюминий. Типоразмер 080</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
+      </offer>
+      <offer id="1LE93030DB321FB4">
+        <vendorCode>1LE93030DB321FB4</vendorCode>
+        <name>1LE9303-0DB32-1FB4</name>
+        <categoryId>31</categoryId>
+        <price>31182</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/alum_flange_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9303-0DB32-1FB4. 0,75 кВт, 1500 об, фланец, термистор.. Корпус Алюминий. Типоразмер 080</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
+      </offer>
+      <offer id="1LE93030DC321AA4">
+        <vendorCode>1LE93030DC321AA4</vendorCode>
+        <name>1LE9303-0DC32-1AA4</name>
+        <categoryId>31</categoryId>
+        <price>26071</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/alum_foot_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9303-0DC32-1AA4. 0,55 кВт, 1000 об/мин, 80M, лапы (B3), 220/380В. Корпус Алюминий. Типоразмер 080</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
+      </offer>
+      <offer id="1LE93030DC321FB4">
+        <vendorCode>1LE93030DC321FB4</vendorCode>
+        <name>1LE9303-0DC32-1FB4</name>
+        <categoryId>31</categoryId>
+        <price>30930</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/alum_flange_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9303-0DC32-1FB4. 0,55 кВТ, 1000 об/мин, 80L, фланец (B5), PTC, 220/380В. Корпус Алюминий. Типоразмер 080</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">1</warehouse>
+      </offer>
+      <offer id="1LE93030EA021AA4">
+        <vendorCode>1LE93030EA021AA4</vendorCode>
+        <name>1LE9303-0EA02-1AA4</name>
+        <categoryId>31</categoryId>
+        <price>32346</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/alum_foot_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9303-0EA02-1AA4. 1,5 кВт, 3000 об/мин, 90S, лапы (B3), 220/380В. Корпус Алюминий. Типоразмер 090</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">2</warehouse>
+        <param name="Вес" unit="кг">17</param>
+      </offer>
+      <offer id="1LE93030EA021FB4">
+        <vendorCode>1LE93030EA021FB4</vendorCode>
+        <name>1LE9303-0EA02-1FB4</name>
+        <categoryId>31</categoryId>
+        <price>37331</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/alum_flange_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9303-0EA02-1FB4. 1,5 кВт, 3000 об., фланец, термистор. Корпус Алюминий. Типоразмер 090</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
+      </offer>
+      <offer id="1LE93030EA421AA4">
+        <vendorCode>1LE93030EA421AA4</vendorCode>
+        <name>1LE9303-0EA42-1AA4</name>
+        <categoryId>31</categoryId>
+        <price>34046</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/alum_foot_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9303-0EA42-1AA4. 2,2 кВт, 3000 об/мин, 90L, лапы (B3), 380/660В. Корпус Алюминий. Типоразмер 090</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
+      </offer>
+      <offer id="1LE93030EA421FA4">
+        <vendorCode>1LE93030EA421FA4</vendorCode>
+        <name>1LE9303-0EA42-1FA4</name>
+        <categoryId>31</categoryId>
+        <price>34724</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/alum_flange_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9303-0EA42-1FA4. 1,5 кВт, 3000 об., фланец. Корпус Алюминий. Типоразмер 090</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
+      </offer>
+      <offer id="1LE93030EA421FB4">
+        <vendorCode>1LE93030EA421FB4</vendorCode>
+        <name>1LE9303-0EA42-1FB4</name>
+        <categoryId>31</categoryId>
+        <price>39063</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/alum_flange_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9303-0EA42-1FB4. 2,2 кВт, 3000 об.,фланец, термистор. Корпус Алюминий. Типоразмер 090</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
+      </offer>
+      <offer id="1LE93030EB021FA4">
+        <vendorCode>1LE93030EB021FA4</vendorCode>
+        <name>1LE9303-0EB02-1FA4</name>
+        <categoryId>31</categoryId>
+        <price>32239</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/alum_flange_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9303-0EB02-1FA4. 1.1 кВт, 1500 об/мин, 90S, фланец IM B5, 220/380В. Корпус Алюминий. Типоразмер 090</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
+      </offer>
+      <offer id="1LE93030EB421AA4">
+        <vendorCode>1LE93030EB421AA4</vendorCode>
+        <name>1LE9303-0EB42-1AA4</name>
+        <categoryId>31</categoryId>
+        <price>33227</price>
+        <vat>7</vat>
+        <step-quantity>1</step-quantity>
+        <preorder>1</preorder>
+        <brand>Prompower</brand>
+        <vendor>Prompower</vendor>
+        <picture>https://prompower.ru/products/prompower/alum_foot_0000.webp</picture>
+        <description>Двигатель PROMPOWER 1LE9303-0EB42-1AA4. 1,5 кВт, 1500 об/мин, 90L, лапы (B3), 220/380В. Корпус Алюминий. Типоразмер 090</description>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">5</warehouse>
+      </offer>
       <offer id="DL80EBK5">
         <vendorCode>DL80EBK5</vendorCode>
         <name>DL-80EBK5</name>
@@ -86798,7 +88010,7 @@
         <brand>Unimat</brand>
         <vendor>Unimat</vendor>
         <description>UN 231-4HF32-0XB0 Модуль аналоговых входов SM1231 8AI 13BITS (необходимо, чтобы версия прошивки контроллера была не ниже 4.0)</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">40</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">39</warehouse>
         <param name="Вес" unit="кг">0.18</param>
       </offer>
       <offer id="UN2315PD320XB0">
@@ -87877,7 +89089,7 @@
         <brand>Unimat</brand>
         <vendor>Unimat</vendor>
         <description>UN 155-1PN01-0AA0 интерфейсный модуль SLAVE PROFINET</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">25</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">24</warehouse>
       </offer>
       <offer id="UN2883AT040AA0">
         <vendorCode>UN2883AT040AA0</vendorCode>
@@ -87996,7 +89208,7 @@
         <brand>Unimat</brand>
         <vendor>Unimat</vendor>
         <description>UN 288-2DT32-0AA0 модуль ввода-вывода дискретных сигналов EM DT32 16DI 24VDC / 16DO 24VDC</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">1</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
       </offer>
       <offer id="UN2882QR160AA0">
         <vendorCode>UN2882QR160AA0</vendorCode>
@@ -88648,7 +89860,7 @@
         <brand>Unimat</brand>
         <vendor>Unimat</vendor>
         <description>UA 407W-WA-30RAM-S Панельный контроллер Combo 7" HMI w/ SR30XPE smart plc</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">10</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">6</warehouse>
       </offer>
       <offer id="UA407WWA20RAMS">
         <vendorCode>UA407WWA20RAMS</vendorCode>
@@ -88716,7 +89928,7 @@
         <brand>Unimat</brand>
         <vendor>Unimat</vendor>
         <description>UN 288-1ST60-0AA0 центральный процессор CPU ST60 36DI/24DO Transistor 24V DC power</description>
-        <warehouse name="Главный склад Prompower и Unimat" unit="шт">1</warehouse>
+        <warehouse name="Главный склад Prompower и Unimat" unit="шт">0</warehouse>
       </offer>
       <offer id="UN2162AD230XB8">
         <vendorCode>UN2162AD230XB8</vendorCode>
